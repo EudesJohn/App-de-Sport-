@@ -1,0 +1,9322 @@
+[
+ {
+  "id": "riz_blanc_cru",
+  "nom": "Riz blanc cru",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 360,
+  "proteines_100g": 7.0,
+  "glucides_100g": 79.0,
+  "lipides_100g": 0.6,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "riz"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "riz_blanc_cuit",
+  "nom": "Riz blanc cuit",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 130,
+  "proteines_100g": 2.7,
+  "glucides_100g": 28.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "riz au gras"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "riz_complet_cuit",
+  "nom": "Riz complet cuit",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 123,
+  "proteines_100g": 2.7,
+  "glucides_100g": 25.6,
+  "lipides_100g": 1.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "riz_gluant_cuit",
+  "nom": "Riz gluant cuit",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 130,
+  "proteines_100g": 2.5,
+  "glucides_100g": 28.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "farine_mais",
+  "nom": "Farine de maïs",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 361,
+  "proteines_100g": 7.5,
+  "glucides_100g": 76.0,
+  "lipides_100g": 3.6,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "maïs moulu"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "semoule_mais",
+  "nom": "Semoule de maïs",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 360,
+  "proteines_100g": 8.0,
+  "glucides_100g": 77.0,
+  "lipides_100g": 2.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "grits"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "mais_grain_cuit",
+  "nom": "Maïs en grains cuit",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 106,
+  "proteines_100g": 3.3,
+  "glucides_100g": 22.0,
+  "lipides_100g": 1.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "maïs doux"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "mais_grille",
+  "nom": "Maïs grillé (épi)",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 120,
+  "proteines_100g": 3.5,
+  "glucides_100g": 25.0,
+  "lipides_100g": 1.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "épi de maïs"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "igname_fraiche",
+  "nom": "Igname fraîche",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 118,
+  "proteines_100g": 1.5,
+  "glucides_100g": 28.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "igname"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "igname_cuite",
+  "nom": "Igname cuite à l'eau",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 116,
+  "proteines_100g": 1.5,
+  "glucides_100g": 27.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "igname bouillie"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "igname_pilee",
+  "nom": "Igname pilée",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 130,
+  "proteines_100g": 1.5,
+  "glucides_100g": 30.0,
+  "lipides_100g": 0.7,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "fufu d'igname"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "manioc_frais",
+  "nom": "Manioc frais",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 160,
+  "proteines_100g": 1.4,
+  "glucides_100g": 38.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "racine de manioc"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "manioc_cuit",
+  "nom": "Manioc cuit",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 125,
+  "proteines_100g": 1.2,
+  "glucides_100g": 30.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "farine_manioc",
+  "nom": "Farine de manioc",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 357,
+  "proteines_100g": 1.6,
+  "glucides_100g": 88.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "farine de tapioca"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "gari",
+  "nom": "Gari",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 350,
+  "proteines_100g": 1.3,
+  "glucides_100g": 86.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "semoule de manioc",
+   "garri"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "attieke",
+  "nom": "Attiéké",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 160,
+  "proteines_100g": 1.6,
+  "glucides_100g": 35.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "attiéké"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "amidon_manioc",
+  "nom": "Amidon de manioc",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 350,
+  "proteines_100g": 0.5,
+  "glucides_100g": 87.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "tapioca"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "patate_douce",
+  "nom": "Patate douce",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 86,
+  "proteines_100g": 1.6,
+  "glucides_100g": 20.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "patate douce blanche"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "pomme_de_terre",
+  "nom": "Pomme de terre",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 77,
+  "proteines_100g": 2.0,
+  "glucides_100g": 17.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "patate"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "taro",
+  "nom": "Taro",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 112,
+  "proteines_100g": 1.5,
+  "glucides_100g": 26.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "macabo",
+   "taro macabo"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "taro_cuit",
+  "nom": "Taro cuit",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 110,
+  "proteines_100g": 1.4,
+  "glucides_100g": 26.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "plantain_mur",
+  "nom": "Banane plantain mûre",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 122,
+  "proteines_100g": 1.3,
+  "glucides_100g": 32.0,
+  "lipides_100g": 0.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "plantain mûr"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "plantain_vert",
+  "nom": "Banane plantain verte",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 152,
+  "proteines_100g": 1.3,
+  "glucides_100g": 36.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "plantain vert"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "plantain_mur_cuit",
+  "nom": "Plantain mûr cuit",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 116,
+  "proteines_100g": 1.2,
+  "glucides_100g": 31.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "pain_baguette",
+  "nom": "Pain (baguette)",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 270,
+  "proteines_100g": 9.0,
+  "glucides_100g": 55.0,
+  "lipides_100g": 1.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "pain"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "pain_mie",
+  "nom": "Pain de mie",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 265,
+  "proteines_100g": 8.0,
+  "glucides_100g": 50.0,
+  "lipides_100g": 3.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "farine_ble",
+  "nom": "Farine de blé",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 364,
+  "proteines_100g": 10.0,
+  "glucides_100g": 76.0,
+  "lipides_100g": 1.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "farine_igname",
+  "nom": "Farine d'igname",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 340,
+  "proteines_100g": 2.0,
+  "glucides_100g": 82.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "spaghetti_cuit",
+  "nom": "Spaghetti cuits",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 158,
+  "proteines_100g": 5.8,
+  "glucides_100g": 31.0,
+  "lipides_100g": 0.9,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "pâtes"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "couscous_cuit",
+  "nom": "Couscous cuit",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 112,
+  "proteines_100g": 3.8,
+  "glucides_100g": 23.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "couscous_sec",
+  "nom": "Couscous sec",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 376,
+  "proteines_100g": 12.0,
+  "glucides_100g": 77.0,
+  "lipides_100g": 1.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "semoule de blé"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "fonio_cuit",
+  "nom": "Fonio cuit",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 120,
+  "proteines_100g": 2.5,
+  "glucides_100g": 26.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "fonio"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "farine_sorgho",
+  "nom": "Farine de sorgho",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 350,
+  "proteines_100g": 10.0,
+  "glucides_100g": 72.0,
+  "lipides_100g": 3.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "sorgho"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "farine_mil",
+  "nom": "Farine de mil",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 340,
+  "proteines_100g": 10.0,
+  "glucides_100g": 70.0,
+  "lipides_100g": 4.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "mil",
+   "petit mil"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "haricot_rouge_sec",
+  "nom": "Haricot rouge sec",
+  "categorie": "legumineuses",
+  "kcal_100g": 330,
+  "proteines_100g": 22.0,
+  "glucides_100g": 60.0,
+  "lipides_100g": 1.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "haricots"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "haricot_cuit",
+  "nom": "Haricots cuits",
+  "categorie": "legumineuses",
+  "kcal_100g": 130,
+  "proteines_100g": 8.5,
+  "glucides_100g": 23.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "haricot rouge cuit"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "niebe_sec",
+  "nom": "Niébé sec",
+  "categorie": "legumineuses",
+  "kcal_100g": 336,
+  "proteines_100g": 23.0,
+  "glucides_100g": 60.0,
+  "lipides_100g": 1.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "haricot cornille",
+   "niébé"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "niebe_cuit",
+  "nom": "Niébé cuit",
+  "categorie": "legumineuses",
+  "kcal_100g": 120,
+  "proteines_100g": 7.5,
+  "glucides_100g": 21.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "arachide_crue",
+  "nom": "Arachides crues",
+  "categorie": "legumineuses",
+  "kcal_100g": 560,
+  "proteines_100g": 26.0,
+  "glucides_100g": 16.0,
+  "lipides_100g": 48.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "cacahuète"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 150
+   }
+  ]
+ },
+ {
+  "id": "arachide_grillee",
+  "nom": "Arachides grillées",
+  "categorie": "legumineuses",
+  "kcal_100g": 580,
+  "proteines_100g": 24.0,
+  "glucides_100g": 20.0,
+  "lipides_100g": 48.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 150
+   }
+  ]
+ },
+ {
+  "id": "pate_arachide",
+  "nom": "Pâte d'arachide",
+  "categorie": "legumineuses",
+  "kcal_100g": 588,
+  "proteines_100g": 25.0,
+  "glucides_100g": 16.0,
+  "lipides_100g": 50.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "beurre de cacahuète"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 16
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   }
+  ]
+ },
+ {
+  "id": "soja_sec",
+  "nom": "Soja sec",
+  "categorie": "legumineuses",
+  "kcal_100g": 400,
+  "proteines_100g": 35.0,
+  "glucides_100g": 25.0,
+  "lipides_100g": 18.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "lentilles_cuites",
+  "nom": "Lentilles cuites",
+  "categorie": "legumineuses",
+  "kcal_100g": 116,
+  "proteines_100g": 9.0,
+  "glucides_100g": 20.0,
+  "lipides_100g": 0.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "pois_secs",
+  "nom": "Pois secs",
+  "categorie": "legumineuses",
+  "kcal_100g": 340,
+  "proteines_100g": 22.0,
+  "glucides_100g": 60.0,
+  "lipides_100g": 1.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "pois_chiche_sec",
+  "nom": "Pois chiches secs",
+  "categorie": "legumineuses",
+  "kcal_100g": 364,
+  "proteines_100g": 19.0,
+  "glucides_100g": 61.0,
+  "lipides_100g": 6.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "sesame",
+  "nom": "Sésame",
+  "categorie": "legumineuses",
+  "kcal_100g": 573,
+  "proteines_100g": 17.0,
+  "glucides_100g": 23.0,
+  "lipides_100g": 50.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "graines de sésame"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 150
+   }
+  ]
+ },
+ {
+  "id": "noix_cajou",
+  "nom": "Noix de cajou",
+  "categorie": "legumineuses",
+  "kcal_100g": 553,
+  "proteines_100g": 18.0,
+  "glucides_100g": 30.0,
+  "lipides_100g": 44.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "cajou"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 150
+   }
+  ]
+ },
+ {
+  "id": "tomate",
+  "nom": "Tomate",
+  "categorie": "legumes",
+  "kcal_100g": 18,
+  "proteines_100g": 0.9,
+  "glucides_100g": 3.9,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "tomate_sechee",
+  "nom": "Tomate séchée",
+  "categorie": "legumes",
+  "kcal_100g": 258,
+  "proteines_100g": 14.0,
+  "glucides_100g": 55.0,
+  "lipides_100g": 3.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "oignon",
+  "nom": "Oignon",
+  "categorie": "legumes",
+  "kcal_100g": 40,
+  "proteines_100g": 1.1,
+  "glucides_100g": 9.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "oignon rouge"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "piment_frais",
+  "nom": "Piment frais",
+  "categorie": "legumes",
+  "kcal_100g": 40,
+  "proteines_100g": 1.9,
+  "glucides_100g": 9.0,
+  "lipides_100g": 0.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "piment"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "poivron",
+  "nom": "Poivron",
+  "categorie": "legumes",
+  "kcal_100g": 26,
+  "proteines_100g": 1.0,
+  "glucides_100g": 6.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "poivron vert"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "gombo",
+  "nom": "Gombo",
+  "categorie": "legumes",
+  "kcal_100g": 33,
+  "proteines_100g": 1.9,
+  "glucides_100g": 7.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "okra"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "gombo_seche",
+  "nom": "Gombo séché en poudre",
+  "categorie": "legumes",
+  "kcal_100g": 285,
+  "proteines_100g": 9.0,
+  "glucides_100g": 60.0,
+  "lipides_100g": 2.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "aubergine",
+  "nom": "Aubergine",
+  "categorie": "legumes",
+  "kcal_100g": 25,
+  "proteines_100g": 1.0,
+  "glucides_100g": 6.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "carotte",
+  "nom": "Carotte",
+  "categorie": "legumes",
+  "kcal_100g": 41,
+  "proteines_100g": 0.9,
+  "glucides_100g": 10.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "chou",
+  "nom": "Chou",
+  "categorie": "legumes",
+  "kcal_100g": 25,
+  "proteines_100g": 1.3,
+  "glucides_100g": 6.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "chou pommé"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "courgette",
+  "nom": "Courgette",
+  "categorie": "legumes",
+  "kcal_100g": 17,
+  "proteines_100g": 1.2,
+  "glucides_100g": 3.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "concombre",
+  "nom": "Concombre",
+  "categorie": "legumes",
+  "kcal_100g": 16,
+  "proteines_100g": 0.7,
+  "glucides_100g": 3.6,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "champignon",
+  "nom": "Champignon",
+  "categorie": "legumes",
+  "kcal_100g": 28,
+  "proteines_100g": 3.0,
+  "glucides_100g": 4.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "epinard",
+  "nom": "Épinards",
+  "categorie": "legumes",
+  "kcal_100g": 23,
+  "proteines_100g": 2.9,
+  "glucides_100g": 3.6,
+  "lipides_100g": 0.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "épinard"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "feuilles_amarante",
+  "nom": "Feuilles d'amarante",
+  "categorie": "legumes",
+  "kcal_100g": 36,
+  "proteines_100g": 4.6,
+  "glucides_100g": 4.0,
+  "lipides_100g": 0.6,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "amarante"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "feuilles_lalo",
+  "nom": "Feuilles de lalo",
+  "categorie": "legumes",
+  "kcal_100g": 34,
+  "proteines_100g": 4.5,
+  "glucides_100g": 4.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "lalo",
+   "corète"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "feuilles_manioc",
+  "nom": "Feuilles de manioc",
+  "categorie": "legumes",
+  "kcal_100g": 65,
+  "proteines_100g": 7.0,
+  "glucides_100g": 9.0,
+  "lipides_100g": 1.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "feuilles de manioc pilées"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "feuilles_patate_douce",
+  "nom": "Feuilles de patate douce",
+  "categorie": "legumes",
+  "kcal_100g": 49,
+  "proteines_100g": 4.5,
+  "glucides_100g": 8.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "feuilles_baobab",
+  "nom": "Feuilles de baobab",
+  "categorie": "legumes",
+  "kcal_100g": 60,
+  "proteines_100g": 4.5,
+  "glucides_100g": 10.0,
+  "lipides_100g": 0.8,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "baobab"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "oseille_guinee",
+  "nom": "Oseille de Guinée",
+  "categorie": "legumes",
+  "kcal_100g": 30,
+  "proteines_100g": 2.0,
+  "glucides_100g": 5.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "bissap feuilles"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "celosie",
+  "nom": "Célorie (feuilles)",
+  "categorie": "legumes",
+  "kcal_100g": 32,
+  "proteines_100g": 4.0,
+  "glucides_100g": 4.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "célorie"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "ail",
+  "nom": "Ail",
+  "categorie": "legumes",
+  "kcal_100g": 149,
+  "proteines_100g": 6.4,
+  "glucides_100g": 33.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "gingembre",
+  "nom": "Gingembre frais",
+  "categorie": "legumes",
+  "kcal_100g": 80,
+  "proteines_100g": 1.8,
+  "glucides_100g": 18.0,
+  "lipides_100g": 0.8,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "boeuf",
+  "nom": "Viande de bœuf",
+  "categorie": "proteines_animales",
+  "kcal_100g": 190,
+  "proteines_100g": 21.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 11.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "bœuf",
+   "viande de bœuf"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "poulet_cuisse",
+  "nom": "Poulet (cuisse)",
+  "categorie": "proteines_animales",
+  "kcal_100g": 180,
+  "proteines_100g": 19.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 11.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "poulet"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "poulet_blanc",
+  "nom": "Poulet (blanc)",
+  "categorie": "proteines_animales",
+  "kcal_100g": 165,
+  "proteines_100g": 31.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 3.6,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "filet de poulet"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "porc",
+  "nom": "Viande de porc",
+  "categorie": "proteines_animales",
+  "kcal_100g": 240,
+  "proteines_100g": 19.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 18.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "porc"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "mouton",
+  "nom": "Viande de mouton",
+  "categorie": "proteines_animales",
+  "kcal_100g": 205,
+  "proteines_100g": 20.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 13.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "agneau",
+   "mouton"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "chevre",
+  "nom": "Viande de chèvre",
+  "categorie": "proteines_animales",
+  "kcal_100g": 160,
+  "proteines_100g": 20.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 8.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "chèvre"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "foie",
+  "nom": "Foie",
+  "categorie": "proteines_animales",
+  "kcal_100g": 135,
+  "proteines_100g": 20.0,
+  "glucides_100g": 4.0,
+  "lipides_100g": 4.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "foie de bœuf"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "tripes",
+  "nom": "Tripes",
+  "categorie": "proteines_animales",
+  "kcal_100g": 130,
+  "proteines_100g": 17.0,
+  "glucides_100g": 2.0,
+  "lipides_100g": 6.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "viande_sechee",
+  "nom": "Viande séchée",
+  "categorie": "proteines_animales",
+  "kcal_100g": 300,
+  "proteines_100g": 50.0,
+  "glucides_100g": 2.0,
+  "lipides_100g": 10.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "viande fumée"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "dinde",
+  "nom": "Viande de dinde",
+  "categorie": "proteines_animales",
+  "kcal_100g": 160,
+  "proteines_100g": 29.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 4.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "dinde"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "wagashi",
+  "nom": "Wagashi (fromage peulh)",
+  "categorie": "proteines_animales",
+  "kcal_100g": 250,
+  "proteines_100g": 17.0,
+  "glucides_100g": 3.0,
+  "lipides_100g": 19.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "fromage peulh"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "tilapia_frais",
+  "nom": "Tilapia frais",
+  "categorie": "poissons",
+  "kcal_100g": 96,
+  "proteines_100g": 20.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 1.7,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "poisson frais"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "tilapia_grille",
+  "nom": "Tilapia grillé",
+  "categorie": "poissons",
+  "kcal_100g": 130,
+  "proteines_100g": 26.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 2.7,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "maquereau",
+  "nom": "Maquereau",
+  "categorie": "poissons",
+  "kcal_100g": 205,
+  "proteines_100g": 19.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 14.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "sardine",
+  "nom": "Sardine",
+  "categorie": "poissons",
+  "kcal_100g": 130,
+  "proteines_100g": 20.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 5.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "sardines"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "poisson_fume",
+  "nom": "Poisson fumé",
+  "categorie": "poissons",
+  "kcal_100g": 300,
+  "proteines_100g": 55.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 8.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "poisson_seche",
+  "nom": "Poisson séché",
+  "categorie": "poissons",
+  "kcal_100g": 280,
+  "proteines_100g": 60.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 6.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "crevette",
+  "nom": "Crevette",
+  "categorie": "poissons",
+  "kcal_100g": 99,
+  "proteines_100g": 24.0,
+  "glucides_100g": 0.2,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "crevettes"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "crevette_sechee",
+  "nom": "Crevettes séchées",
+  "categorie": "poissons",
+  "kcal_100g": 300,
+  "proteines_100g": 60.0,
+  "glucides_100g": 4.0,
+  "lipides_100g": 5.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "crabe",
+  "nom": "Crabe",
+  "categorie": "poissons",
+  "kcal_100g": 87,
+  "proteines_100g": 18.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 1.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "anchois",
+  "nom": "Anchois",
+  "categorie": "poissons",
+  "kcal_100g": 131,
+  "proteines_100g": 20.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 5.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "oeuf",
+  "nom": "Œuf",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 143,
+  "proteines_100g": 13.0,
+  "glucides_100g": 1.0,
+  "lipides_100g": 10.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "œuf",
+   "oeufs"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   }
+  ]
+ },
+ {
+  "id": "oeuf_bouilli",
+  "nom": "Œuf bouilli",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 155,
+  "proteines_100g": 13.0,
+  "glucides_100g": 1.1,
+  "lipides_100g": 11.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "œuf dur"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   }
+  ]
+ },
+ {
+  "id": "lait_vache",
+  "nom": "Lait de vache",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 62,
+  "proteines_100g": 3.2,
+  "glucides_100g": 4.8,
+  "lipides_100g": 3.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "lait"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "lait_poudre",
+  "nom": "Lait en poudre",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 496,
+  "proteines_100g": 26.0,
+  "glucides_100g": 38.0,
+  "lipides_100g": 27.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "lait_caille",
+  "nom": "Lait caillé",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 61,
+  "proteines_100g": 3.3,
+  "glucides_100g": 4.7,
+  "lipides_100g": 3.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "yaourt local"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "yaourt",
+  "nom": "Yaourt nature",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 61,
+  "proteines_100g": 3.5,
+  "glucides_100g": 4.7,
+  "lipides_100g": 3.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "lait_evapore",
+  "nom": "Lait évaporé",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 134,
+  "proteines_100g": 6.8,
+  "glucides_100g": 10.0,
+  "lipides_100g": 7.6,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "lait_coco",
+  "nom": "Lait de coco",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 230,
+  "proteines_100g": 2.3,
+  "glucides_100g": 5.5,
+  "lipides_100g": 23.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "huile_palme_rouge",
+  "nom": "Huile de palme rouge",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 900,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 100.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "huile rouge"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 4.5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 13
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "huile_arachide",
+  "nom": "Huile d'arachide",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 900,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 100.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "huile"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 4.5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 13
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "huile_coco",
+  "nom": "Huile de coco",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 900,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 100.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 4.5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 13
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "huile_soja",
+  "nom": "Huile de soja",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 900,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 100.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 4.5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 13
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "beurre_karite",
+  "nom": "Beurre de karité",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 900,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 100.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "karité"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 4.5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 13
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "margarine",
+  "nom": "Margarine",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 720,
+  "proteines_100g": 0.5,
+  "glucides_100g": 1.0,
+  "lipides_100g": 80.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 4.5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 13
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "beurre",
+  "nom": "Beurre",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 717,
+  "proteines_100g": 0.9,
+  "glucides_100g": 0.1,
+  "lipides_100g": 81.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 4.5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 13
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "noix_coco_rapee",
+  "nom": "Noix de coco râpée",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 660,
+  "proteines_100g": 7.0,
+  "glucides_100g": 24.0,
+  "lipides_100g": 65.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "coco râpée"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 150
+   }
+  ]
+ },
+ {
+  "id": "noix_coco_fraiche",
+  "nom": "Noix de coco fraîche",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 354,
+  "proteines_100g": 3.3,
+  "glucides_100g": 15.0,
+  "lipides_100g": 33.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "coco"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "cube_bouillon",
+  "nom": "Cube bouillon",
+  "categorie": "condiments",
+  "kcal_100g": 250,
+  "proteines_100g": 10.0,
+  "glucides_100g": 20.0,
+  "lipides_100g": 10.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "maggi",
+   "jumbo"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "bouillon_poudre",
+  "nom": "Bouillon en poudre",
+  "categorie": "condiments",
+  "kcal_100g": 200,
+  "proteines_100g": 8.0,
+  "glucides_100g": 25.0,
+  "lipides_100g": 7.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "sel",
+  "nom": "Sel",
+  "categorie": "condiments",
+  "kcal_100g": 0,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "poivre_noir",
+  "nom": "Poivre noir",
+  "categorie": "condiments",
+  "kcal_100g": 251,
+  "proteines_100g": 10.0,
+  "glucides_100g": 46.0,
+  "lipides_100g": 3.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "poivre"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "piment_poudre",
+  "nom": "Piment en poudre",
+  "categorie": "condiments",
+  "kcal_100g": 318,
+  "proteines_100g": 12.0,
+  "glucides_100g": 29.3,
+  "lipides_100g": 17.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "soumbala",
+  "nom": "Soumbala (néré)",
+  "categorie": "condiments",
+  "kcal_100g": 250,
+  "proteines_100g": 25.0,
+  "glucides_100g": 20.0,
+  "lipides_100g": 10.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "néré",
+   "dawadawa"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "sauce_soja",
+  "nom": "Sauce soja",
+  "categorie": "condiments",
+  "kcal_100g": 53,
+  "proteines_100g": 8.0,
+  "glucides_100g": 5.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "vinaigre",
+  "nom": "Vinaigre",
+  "categorie": "condiments",
+  "kcal_100g": 20,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.6,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "epices_melange",
+  "nom": "Mélange d'épices",
+  "categorie": "condiments",
+  "kcal_100g": 250,
+  "proteines_100g": 10.0,
+  "glucides_100g": 45.0,
+  "lipides_100g": 5.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "gingembre_poudre",
+  "nom": "Gingembre en poudre",
+  "categorie": "condiments",
+  "kcal_100g": 335,
+  "proteines_100g": 9.0,
+  "glucides_100g": 70.0,
+  "lipides_100g": 4.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "tomate_concentree",
+  "nom": "Concentré de tomate",
+  "categorie": "condiments",
+  "kcal_100g": 82,
+  "proteines_100g": 4.0,
+  "glucides_100g": 19.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "purée de tomate"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 16
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   }
+  ]
+ },
+ {
+  "id": "moutarde",
+  "nom": "Moutarde",
+  "categorie": "condiments",
+  "kcal_100g": 66,
+  "proteines_100g": 4.0,
+  "glucides_100g": 8.0,
+  "lipides_100g": 3.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "moringa_poudre",
+  "nom": "Poudre de feuilles de moringa",
+  "categorie": "condiments",
+  "kcal_100g": 205,
+  "proteines_100g": 27.0,
+  "glucides_100g": 19.8,
+  "lipides_100g": 2.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "moringa"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "mangue",
+  "nom": "Mangue",
+  "categorie": "fruits",
+  "kcal_100g": 60,
+  "proteines_100g": 0.8,
+  "glucides_100g": 15.0,
+  "lipides_100g": 0.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "ananas",
+  "nom": "Ananas",
+  "categorie": "fruits",
+  "kcal_100g": 50,
+  "proteines_100g": 0.5,
+  "glucides_100g": 13.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "papaye",
+  "nom": "Papaye",
+  "categorie": "fruits",
+  "kcal_100g": 43,
+  "proteines_100g": 0.5,
+  "glucides_100g": 11.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "banane_douce",
+  "nom": "Banane douce",
+  "categorie": "fruits",
+  "kcal_100g": 89,
+  "proteines_100g": 1.1,
+  "glucides_100g": 23.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "banane"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "orange",
+  "nom": "Orange",
+  "categorie": "fruits",
+  "kcal_100g": 47,
+  "proteines_100g": 0.9,
+  "glucides_100g": 12.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "citron",
+  "nom": "Citron",
+  "categorie": "fruits",
+  "kcal_100g": 29,
+  "proteines_100g": 1.1,
+  "glucides_100g": 9.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "citron vert"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "pasteque",
+  "nom": "Pastèque",
+  "categorie": "fruits",
+  "kcal_100g": 30,
+  "proteines_100g": 0.6,
+  "glucides_100g": 8.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "goyave",
+  "nom": "Goyave",
+  "categorie": "fruits",
+  "kcal_100g": 51,
+  "proteines_100g": 2.6,
+  "glucides_100g": 13.0,
+  "lipides_100g": 0.6,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "avocat",
+  "nom": "Avocat",
+  "categorie": "fruits",
+  "kcal_100g": 160,
+  "proteines_100g": 2.0,
+  "glucides_100g": 9.0,
+  "lipides_100g": 15.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "tamarin",
+  "nom": "Tamarin",
+  "categorie": "fruits",
+  "kcal_100g": 239,
+  "proteines_100g": 2.8,
+  "glucides_100g": 62.0,
+  "lipides_100g": 0.6,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "corossol",
+  "nom": "Corossol",
+  "categorie": "fruits",
+  "kcal_100g": 66,
+  "proteines_100g": 1.0,
+  "glucides_100g": 17.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "anone"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "raisin",
+  "nom": "Raisin",
+  "categorie": "fruits",
+  "kcal_100g": 69,
+  "proteines_100g": 0.7,
+  "glucides_100g": 18.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "pomme",
+  "nom": "Pomme",
+  "categorie": "fruits",
+  "kcal_100g": 52,
+  "proteines_100g": 0.3,
+  "glucides_100g": 14.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "mangue_sechee",
+  "nom": "Mangue séchée",
+  "categorie": "fruits",
+  "kcal_100g": 319,
+  "proteines_100g": 2.3,
+  "glucides_100g": 78.0,
+  "lipides_100g": 1.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 150
+   }
+  ]
+ },
+ {
+  "id": "eau",
+  "nom": "Eau",
+  "categorie": "boissons",
+  "kcal_100g": 0,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "jus_orange",
+  "nom": "Jus d'orange",
+  "categorie": "boissons",
+  "kcal_100g": 45,
+  "proteines_100g": 0.7,
+  "glucides_100g": 10.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "bissap",
+  "nom": "Jus de bissap",
+  "categorie": "boissons",
+  "kcal_100g": 40,
+  "proteines_100g": 0.1,
+  "glucides_100g": 10.0,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "bissap"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "soda_cola",
+  "nom": "Soda cola",
+  "categorie": "boissons",
+  "kcal_100g": 42,
+  "proteines_100g": 0.0,
+  "glucides_100g": 10.6,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "coca"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "biere",
+  "nom": "Bière",
+  "categorie": "boissons",
+  "kcal_100g": 43,
+  "proteines_100g": 0.5,
+  "glucides_100g": 3.6,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "cafe_noir",
+  "nom": "Café noir",
+  "categorie": "boissons",
+  "kcal_100g": 1,
+  "proteines_100g": 0.1,
+  "glucides_100g": 0.0,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "café"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "the_sans_sucre",
+  "nom": "Thé sans sucre",
+  "categorie": "boissons",
+  "kcal_100g": 1,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.2,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "thé"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "jus_gingembre",
+  "nom": "Jus de gingembre",
+  "categorie": "boissons",
+  "kcal_100g": 45,
+  "proteines_100g": 0.2,
+  "glucides_100g": 11.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "eau_coco",
+  "nom": "Eau de coco",
+  "categorie": "boissons",
+  "kcal_100g": 19,
+  "proteines_100g": 0.7,
+  "glucides_100g": 3.7,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "boisson_soja",
+  "nom": "Boisson au soja",
+  "categorie": "boissons",
+  "kcal_100g": 45,
+  "proteines_100g": 2.5,
+  "glucides_100g": 3.0,
+  "lipides_100g": 2.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "soja liquide"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "sucre_blanc",
+  "nom": "Sucre blanc",
+  "categorie": "sucres_snacks",
+  "kcal_100g": 400,
+  "proteines_100g": 0.0,
+  "glucides_100g": 100.0,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "sucre"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "miel",
+  "nom": "Miel",
+  "categorie": "sucres_snacks",
+  "kcal_100g": 304,
+  "proteines_100g": 0.3,
+  "glucides_100g": 80.0,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "chocolat_noir",
+  "nom": "Chocolat noir",
+  "categorie": "sucres_snacks",
+  "kcal_100g": 546,
+  "proteines_100g": 5.0,
+  "glucides_100g": 61.0,
+  "lipides_100g": 31.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 40
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 40
+   }
+  ]
+ },
+ {
+  "id": "biscuit_sec",
+  "nom": "Biscuit sec",
+  "categorie": "sucres_snacks",
+  "kcal_100g": 450,
+  "proteines_100g": 8.0,
+  "glucides_100g": 75.0,
+  "lipides_100g": 13.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "biscuits"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 40
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 40
+   }
+  ]
+ },
+ {
+  "id": "confiture",
+  "nom": "Confiture",
+  "categorie": "sucres_snacks",
+  "kcal_100g": 250,
+  "proteines_100g": 0.4,
+  "glucides_100g": 60.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "bonbon",
+  "nom": "Bonbon",
+  "categorie": "sucres_snacks",
+  "kcal_100g": 390,
+  "proteines_100g": 0.0,
+  "glucides_100g": 98.0,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "bonbons"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 40
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 40
+   }
+  ]
+ },
+ {
+  "id": "riz_basmati_cuit",
+  "nom": "Riz basmati cuit",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 125,
+  "proteines_100g": 2.7,
+  "glucides_100g": 28.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "mais_concasse",
+  "nom": "Maïs concassé",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 363,
+  "proteines_100g": 9.0,
+  "glucides_100g": 74.0,
+  "lipides_100g": 3.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "maïs pilé"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "farine_riz",
+  "nom": "Farine de riz",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 357,
+  "proteines_100g": 7.0,
+  "glucides_100g": 80.0,
+  "lipides_100g": 1.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "tapioca_perles",
+  "nom": "Perles de tapioca",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 351,
+  "proteines_100g": 0.5,
+  "glucides_100g": 87.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "pain_local",
+  "nom": "Pain de boulangerie",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 274,
+  "proteines_100g": 8.0,
+  "glucides_100g": 56.0,
+  "lipides_100g": 2.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "pain local"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "farine_banane",
+  "nom": "Farine de banane",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 341,
+  "proteines_100g": 3.0,
+  "glucides_100g": 80.0,
+  "lipides_100g": 1.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "patate_douce_frite",
+  "nom": "Patate douce frite",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 296,
+  "proteines_100g": 2.0,
+  "glucides_100g": 45.0,
+  "lipides_100g": 12.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "haricot_vert",
+  "nom": "Haricots verts",
+  "categorie": "legumes",
+  "kcal_100g": 37,
+  "proteines_100g": 1.8,
+  "glucides_100g": 7.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "petit_pois",
+  "nom": "Petits pois",
+  "categorie": "legumes",
+  "kcal_100g": 80,
+  "proteines_100g": 5.0,
+  "glucides_100g": 14.0,
+  "lipides_100g": 0.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "courge_musquee",
+  "nom": "Courge musquée",
+  "categorie": "legumes",
+  "kcal_100g": 31,
+  "proteines_100g": 1.0,
+  "glucides_100g": 6.5,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "courge"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "citrouille",
+  "nom": "Citrouille",
+  "categorie": "legumes",
+  "kcal_100g": 31,
+  "proteines_100g": 1.0,
+  "glucides_100g": 6.5,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "patate_douce_blanche",
+  "nom": "Patate douce blanche",
+  "categorie": "cereales_tubercules",
+  "kcal_100g": 87,
+  "proteines_100g": 1.6,
+  "glucides_100g": 20.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 80
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "oignon_vert",
+  "nom": "Oignon vert",
+  "categorie": "legumes",
+  "kcal_100g": 37,
+  "proteines_100g": 1.8,
+  "glucides_100g": 7.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "ciboule"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "tomate_cerise",
+  "nom": "Tomate cerise",
+  "categorie": "legumes",
+  "kcal_100g": 21,
+  "proteines_100g": 0.9,
+  "glucides_100g": 3.9,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "poireau",
+  "nom": "Poireau",
+  "categorie": "legumes",
+  "kcal_100g": 65,
+  "proteines_100g": 1.5,
+  "glucides_100g": 14.0,
+  "lipides_100g": 0.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "persil",
+  "nom": "Persil",
+  "categorie": "legumes",
+  "kcal_100g": 43,
+  "proteines_100g": 3.0,
+  "glucides_100g": 6.0,
+  "lipides_100g": 0.8,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "menthe",
+  "nom": "Menthe fraîche",
+  "categorie": "legumes",
+  "kcal_100g": 50,
+  "proteines_100g": 3.0,
+  "glucides_100g": 8.0,
+  "lipides_100g": 0.7,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "menthe"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "feuilles_morelle",
+  "nom": "Feuilles de morelle noire",
+  "categorie": "legumes",
+  "kcal_100g": 41,
+  "proteines_100g": 4.0,
+  "glucides_100g": 5.0,
+  "lipides_100g": 0.6,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "morelle"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "epinard_cuit",
+  "nom": "Épinards cuits",
+  "categorie": "legumes",
+  "kcal_100g": 32,
+  "proteines_100g": 3.0,
+  "glucides_100g": 4.0,
+  "lipides_100g": 0.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 25
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "piment_seche",
+  "nom": "Piment séché",
+  "categorie": "condiments",
+  "kcal_100g": 320,
+  "proteines_100g": 9.0,
+  "glucides_100g": 44.0,
+  "lipides_100g": 12.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "piment sec"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 3
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "poulet_grille",
+  "nom": "Poulet grillé",
+  "categorie": "proteines_animales",
+  "kcal_100g": 188,
+  "proteines_100g": 29.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 8.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "boeuf_hache",
+  "nom": "Bœuf haché",
+  "categorie": "proteines_animales",
+  "kcal_100g": 257,
+  "proteines_100g": 26.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 17.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "viande hachée"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "poisson_chat",
+  "nom": "Poisson-chat",
+  "categorie": "poissons",
+  "kcal_100g": 104,
+  "proteines_100g": 18.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 3.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "carpe",
+  "nom": "Carpe",
+  "categorie": "poissons",
+  "kcal_100g": 99,
+  "proteines_100g": 18.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 3.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "thon",
+  "nom": "Thon",
+  "categorie": "poissons",
+  "kcal_100g": 172,
+  "proteines_100g": 25.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 8.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "chinchard",
+  "nom": "Chinchard",
+  "categorie": "poissons",
+  "kcal_100g": 148,
+  "proteines_100g": 20.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 7.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "saurel"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "calmar",
+  "nom": "Calmar",
+  "categorie": "poissons",
+  "kcal_100g": 89,
+  "proteines_100g": 16.0,
+  "glucides_100g": 3.0,
+  "lipides_100g": 1.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "encornet"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "huitre",
+  "nom": "Huître",
+  "categorie": "poissons",
+  "kcal_100g": 77,
+  "proteines_100g": 9.0,
+  "glucides_100g": 5.0,
+  "lipides_100g": 2.3,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "huîtres"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "fromage",
+  "nom": "Fromage",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 348,
+  "proteines_100g": 25.0,
+  "glucides_100g": 1.3,
+  "lipides_100g": 27.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 100
+   }
+  ]
+ },
+ {
+  "id": "poudre_lait_ecreme",
+  "nom": "Lait en poudre écrémé",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 361,
+  "proteines_100g": 36.0,
+  "glucides_100g": 52.0,
+  "lipides_100g": 1.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "lait_coco_poudre",
+  "nom": "Lait de coco en poudre",
+  "categorie": "oeufs_laitages",
+  "kcal_100g": 644,
+  "proteines_100g": 6.0,
+  "glucides_100g": 20.0,
+  "lipides_100g": 60.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "lentilles_rouges",
+  "nom": "Lentilles rouges",
+  "categorie": "legumineuses",
+  "kcal_100g": 349,
+  "proteines_100g": 25.0,
+  "glucides_100g": 60.0,
+  "lipides_100g": 1.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "haricot_blanc",
+  "nom": "Haricots blancs secs",
+  "categorie": "legumineuses",
+  "kcal_100g": 342,
+  "proteines_100g": 22.0,
+  "glucides_100g": 60.0,
+  "lipides_100g": 1.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "noix_kola",
+  "nom": "Noix de kola",
+  "categorie": "legumineuses",
+  "kcal_100g": 260,
+  "proteines_100g": 7.0,
+  "glucides_100g": 40.0,
+  "lipides_100g": 8.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "cola"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 150
+   }
+  ]
+ },
+ {
+  "id": "noix_cajou_grillee",
+  "nom": "Noix de cajou grillées",
+  "categorie": "legumineuses",
+  "kcal_100g": 560,
+  "proteines_100g": 17.0,
+  "glucides_100g": 33.0,
+  "lipides_100g": 40.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 150
+   }
+  ]
+ },
+ {
+  "id": "farine_arachide",
+  "nom": "Farine d'arachide",
+  "categorie": "legumineuses",
+  "kcal_100g": 580,
+  "proteines_100g": 25.0,
+  "glucides_100g": 30.0,
+  "lipides_100g": 40.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 200
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 150
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 500
+   }
+  ]
+ },
+ {
+  "id": "graines_courge",
+  "nom": "Graines de courge",
+  "categorie": "legumineuses",
+  "kcal_100g": 559,
+  "proteines_100g": 30.0,
+  "glucides_100g": 11.0,
+  "lipides_100g": 49.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 150
+   }
+  ]
+ },
+ {
+  "id": "poire",
+  "nom": "Poire",
+  "categorie": "fruits",
+  "kcal_100g": 63,
+  "proteines_100g": 0.4,
+  "glucides_100g": 15.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "mangue_verte",
+  "nom": "Mangue verte",
+  "categorie": "fruits",
+  "kcal_100g": 67,
+  "proteines_100g": 0.8,
+  "glucides_100g": 15.0,
+  "lipides_100g": 0.4,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "goyave_chine",
+  "nom": "Goyave de Chine",
+  "categorie": "fruits",
+  "kcal_100g": 40,
+  "proteines_100g": 0.9,
+  "glucides_100g": 8.0,
+  "lipides_100g": 0.5,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "fruit_du_pain",
+  "nom": "Fruit à pain",
+  "categorie": "fruits",
+  "kcal_100g": 117,
+  "proteines_100g": 1.7,
+  "glucides_100g": 27.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "safou",
+  "nom": "Safou (prune africaine)",
+  "categorie": "fruits",
+  "kcal_100g": 204,
+  "proteines_100g": 5.0,
+  "glucides_100g": 10.0,
+  "lipides_100g": 16.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "prune africaine"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 120
+   },
+   {
+    "unite": "tranche",
+    "libelle": "tranche",
+    "quantite": 1,
+    "grammes": 50
+   },
+   {
+    "unite": "poignee",
+    "libelle": "poignée",
+    "quantite": 1,
+    "grammes": 60
+   }
+  ]
+ },
+ {
+  "id": "huile_coton",
+  "nom": "Huile de coton",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 900,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 100.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 4.5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 13
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "graisse_boeuf",
+  "nom": "Graisse de bœuf",
+  "categorie": "matieres_grosses",
+  "kcal_100g": 792,
+  "proteines_100g": 0.0,
+  "glucides_100g": 0.0,
+  "lipides_100g": 88.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [
+   "suif"
+  ],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 4.5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 13
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 30
+   },
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "chocolat_lait",
+  "nom": "Chocolat au lait",
+  "categorie": "sucres_snacks",
+  "kcal_100g": 536,
+  "proteines_100g": 7.6,
+  "glucides_100g": 59.0,
+  "lipides_100g": 30.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "morceau",
+    "libelle": "morceau",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 40
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 40
+   }
+  ]
+ },
+ {
+  "id": "sucre_roux",
+  "nom": "Sucre roux",
+  "categorie": "sucres_snacks",
+  "kcal_100g": 392,
+  "proteines_100g": 0.0,
+  "glucides_100g": 98.0,
+  "lipides_100g": 0.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_cafe",
+    "libelle": "cuillère à café",
+    "quantite": 1,
+    "grammes": 5
+   },
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 15
+   },
+   {
+    "unite": "sachet",
+    "libelle": "sachet",
+    "quantite": 1,
+    "grammes": 10
+   }
+  ]
+ },
+ {
+  "id": "sauce_piment",
+  "nom": "Sauce piment",
+  "categorie": "condiments",
+  "kcal_100g": 70,
+  "proteines_100g": 3.0,
+  "glucides_100g": 10.0,
+  "lipides_100g": 2.0,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "cuillere_soupe",
+    "libelle": "cuillère à soupe",
+    "quantite": 1,
+    "grammes": 20
+   },
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 60
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   }
+  ]
+ },
+ {
+  "id": "jus_ananas",
+  "nom": "Jus d'ananas",
+  "categorie": "boissons",
+  "kcal_100g": 51,
+  "proteines_100g": 0.4,
+  "glucides_100g": 12.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "jus_mangue",
+  "nom": "Jus de mangue",
+  "categorie": "boissons",
+  "kcal_100g": 47,
+  "proteines_100g": 0.3,
+  "glucides_100g": 11.0,
+  "lipides_100g": 0.2,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "jus_tamarin",
+  "nom": "Jus de tamarin",
+  "categorie": "boissons",
+  "kcal_100g": 43,
+  "proteines_100g": 0.5,
+  "glucides_100g": 10.0,
+  "lipides_100g": 0.1,
+  "est_plat": false,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "verre",
+    "libelle": "verre",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "tasse",
+    "libelle": "tasse",
+    "quantite": 1,
+    "grammes": 200
+   }
+  ]
+ },
+ {
+  "id": "plat_pate_rouge",
+  "nom": "Pâte rouge",
+  "categorie": "plats",
+  "kcal_100g": 160,
+  "proteines_100g": 3.5,
+  "glucides_100g": 30.0,
+  "lipides_100g": 3.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_pate_blanche",
+  "nom": "Pâte blanche",
+  "categorie": "plats",
+  "kcal_100g": 150,
+  "proteines_100g": 3.0,
+  "glucides_100g": 30.0,
+  "lipides_100g": 2.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_igname_pilee_sauce_tomate",
+  "nom": "Igname pilée sauce tomate",
+  "categorie": "plats",
+  "kcal_100g": 130,
+  "proteines_100g": 2.5,
+  "glucides_100g": 27.0,
+  "lipides_100g": 1.5,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_akassa_sauce_tomate",
+  "nom": "Akassa sauce tomate",
+  "categorie": "plats",
+  "kcal_100g": 155,
+  "proteines_100g": 3.2,
+  "glucides_100g": 32.0,
+  "lipides_100g": 1.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_atassi_riz_haricot",
+  "nom": "Atassi (riz-haricot)",
+  "categorie": "plats",
+  "kcal_100g": 165,
+  "proteines_100g": 5.0,
+  "glucides_100g": 30.0,
+  "lipides_100g": 2.5,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_graine_poisson",
+  "nom": "Sauce graine au poisson",
+  "categorie": "plats",
+  "kcal_100g": 200,
+  "proteines_100g": 3.0,
+  "glucides_100g": 6.0,
+  "lipides_100g": 18.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_tomate",
+  "nom": "Sauce tomate",
+  "categorie": "plats",
+  "kcal_100g": 90,
+  "proteines_100g": 2.0,
+  "glucides_100g": 8.0,
+  "lipides_100g": 6.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_arachide",
+  "nom": "Sauce arachide",
+  "categorie": "plats",
+  "kcal_100g": 220,
+  "proteines_100g": 8.0,
+  "glucides_100g": 8.0,
+  "lipides_100g": 17.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_gombo",
+  "nom": "Sauce gombo",
+  "categorie": "plats",
+  "kcal_100g": 70,
+  "proteines_100g": 2.0,
+  "glucides_100g": 7.0,
+  "lipides_100g": 4.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_legume",
+  "nom": "Sauce légume",
+  "categorie": "plats",
+  "kcal_100g": 80,
+  "proteines_100g": 4.0,
+  "glucides_100g": 6.0,
+  "lipides_100g": 5.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_claire_poisson",
+  "nom": "Sauce claire de poisson",
+  "categorie": "plats",
+  "kcal_100g": 55,
+  "proteines_100g": 5.0,
+  "glucides_100g": 3.0,
+  "lipides_100g": 2.5,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_nere",
+  "nom": "Sauce néré",
+  "categorie": "plats",
+  "kcal_100g": 120,
+  "proteines_100g": 4.0,
+  "glucides_100g": 6.0,
+  "lipides_100g": 9.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_riz_au_gras",
+  "nom": "Riz au gras",
+  "categorie": "plats",
+  "kcal_100g": 180,
+  "proteines_100g": 4.0,
+  "glucides_100g": 28.0,
+  "lipides_100g": 6.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_alocco",
+  "nom": "Aloco",
+  "categorie": "plats",
+  "kcal_100g": 300,
+  "proteines_100g": 1.5,
+  "glucides_100g": 40.0,
+  "lipides_100g": 15.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_igname_frite",
+  "nom": "Igname frite",
+  "categorie": "plats",
+  "kcal_100g": 320,
+  "proteines_100g": 2.0,
+  "glucides_100g": 45.0,
+  "lipides_100g": 15.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_frites",
+  "nom": "Frites de pomme de terre",
+  "categorie": "plats",
+  "kcal_100g": 312,
+  "proteines_100g": 3.4,
+  "glucides_100g": 41.0,
+  "lipides_100g": 15.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_ablo",
+  "nom": "Ablo",
+  "categorie": "plats",
+  "kcal_100g": 250,
+  "proteines_100g": 5.0,
+  "glucides_100g": 40.0,
+  "lipides_100g": 8.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_akara",
+  "nom": "Akara (beignets de niébé)",
+  "categorie": "plats",
+  "kcal_100g": 300,
+  "proteines_100g": 10.0,
+  "glucides_100g": 30.0,
+  "lipides_100g": 16.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_beignet_sucre",
+  "nom": "Beignet sucré",
+  "categorie": "plats",
+  "kcal_100g": 350,
+  "proteines_100g": 5.0,
+  "glucides_100g": 50.0,
+  "lipides_100g": 14.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_bouillie_mil",
+  "nom": "Bouillie de mil",
+  "categorie": "plats",
+  "kcal_100g": 55,
+  "proteines_100g": 1.5,
+  "glucides_100g": 11.0,
+  "lipides_100g": 0.5,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_bouillie_mais",
+  "nom": "Bouillie de maïs",
+  "categorie": "plats",
+  "kcal_100g": 60,
+  "proteines_100g": 1.0,
+  "glucides_100g": 13.0,
+  "lipides_100g": 0.5,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_bouillie_mil_sucree",
+  "nom": "Bouillie de mil sucrée",
+  "categorie": "plats",
+  "kcal_100g": 70,
+  "proteines_100g": 1.6,
+  "glucides_100g": 14.0,
+  "lipides_100g": 1.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_gari_haricot",
+  "nom": "Gari et haricots",
+  "categorie": "plats",
+  "kcal_100g": 200,
+  "proteines_100g": 6.0,
+  "glucides_100g": 32.0,
+  "lipides_100g": 6.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_attieke_poisson",
+  "nom": "Attiéké poisson",
+  "categorie": "plats",
+  "kcal_100g": 170,
+  "proteines_100g": 6.0,
+  "glucides_100g": 26.0,
+  "lipides_100g": 5.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_poulet_braise",
+  "nom": "Poulet braisé",
+  "categorie": "plats",
+  "kcal_100g": 210,
+  "proteines_100g": 25.0,
+  "glucides_100g": 1.0,
+  "lipides_100g": 12.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_choukouya",
+  "nom": "Choukouya (chèvre grillée)",
+  "categorie": "plats",
+  "kcal_100g": 200,
+  "proteines_100g": 25.0,
+  "glucides_100g": 2.0,
+  "lipides_100g": 10.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_poisson_braise",
+  "nom": "Poisson braisé",
+  "categorie": "plats",
+  "kcal_100g": 150,
+  "proteines_100g": 24.0,
+  "glucides_100g": 1.0,
+  "lipides_100g": 6.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_poisson_frit",
+  "nom": "Poisson frit",
+  "categorie": "plats",
+  "kcal_100g": 250,
+  "proteines_100g": 22.0,
+  "glucides_100g": 3.0,
+  "lipides_100g": 16.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_poulet_frit",
+  "nom": "Poulet frit",
+  "categorie": "plats",
+  "kcal_100g": 260,
+  "proteines_100g": 24.0,
+  "glucides_100g": 4.0,
+  "lipides_100g": 17.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_brochette_boeuf",
+  "nom": "Brochette de bœuf",
+  "categorie": "plats",
+  "kcal_100g": 230,
+  "proteines_100g": 24.0,
+  "glucides_100g": 2.0,
+  "lipides_100g": 14.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_wagashi_frit",
+  "nom": "Wagashi frit",
+  "categorie": "plats",
+  "kcal_100g": 300,
+  "proteines_100g": 17.0,
+  "glucides_100g": 3.0,
+  "lipides_100g": 24.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_omelette",
+  "nom": "Omelette",
+  "categorie": "plats",
+  "kcal_100g": 180,
+  "proteines_100g": 12.0,
+  "glucides_100g": 2.0,
+  "lipides_100g": 14.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_pain_omelette",
+  "nom": "Pain omelette",
+  "categorie": "plats",
+  "kcal_100g": 250,
+  "proteines_100g": 10.0,
+  "glucides_100g": 30.0,
+  "lipides_100g": 9.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_spaghetti_sauce",
+  "nom": "Spaghetti sauce tomate",
+  "categorie": "plats",
+  "kcal_100g": 160,
+  "proteines_100g": 5.0,
+  "glucides_100g": 25.0,
+  "lipides_100g": 4.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_salade_tomate_oignon",
+  "nom": "Salade tomate-oignon",
+  "categorie": "plats",
+  "kcal_100g": 40,
+  "proteines_100g": 1.0,
+  "glucides_100g": 6.0,
+  "lipides_100g": 1.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_salade_avocat_tomate",
+  "nom": "Salade avocat-tomate",
+  "categorie": "plats",
+  "kcal_100g": 90,
+  "proteines_100g": 1.5,
+  "glucides_100g": 6.0,
+  "lipides_100g": 7.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_ragout_igname",
+  "nom": "Ragoût d'igname",
+  "categorie": "plats",
+  "kcal_100g": 140,
+  "proteines_100g": 4.0,
+  "glucides_100g": 22.0,
+  "lipides_100g": 4.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_soupe_poisson",
+  "nom": "Soupe de poisson",
+  "categorie": "plats",
+  "kcal_100g": 60,
+  "proteines_100g": 8.0,
+  "glucides_100g": 2.0,
+  "lipides_100g": 2.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_soupe_arachide",
+  "nom": "Soupe d'arachide",
+  "categorie": "plats",
+  "kcal_100g": 120,
+  "proteines_100g": 6.0,
+  "glucides_100g": 6.0,
+  "lipides_100g": 8.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_fufu",
+  "nom": "Fufu",
+  "categorie": "plats",
+  "kcal_100g": 145,
+  "proteines_100g": 1.2,
+  "glucides_100g": 34.0,
+  "lipides_100g": 0.2,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_eba",
+  "nom": "Eba (gari)",
+  "categorie": "plats",
+  "kcal_100g": 160,
+  "proteines_100g": 1.5,
+  "glucides_100g": 38.0,
+  "lipides_100g": 0.5,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_semoule_mais",
+  "nom": "Semoule de maïs (pâte)",
+  "categorie": "plats",
+  "kcal_100g": 145,
+  "proteines_100g": 2.0,
+  "glucides_100g": 33.0,
+  "lipides_100g": 0.7,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_amiwo",
+  "nom": "Amiwo",
+  "categorie": "plats",
+  "kcal_100g": 180,
+  "proteines_100g": 5.0,
+  "glucides_100g": 28.0,
+  "lipides_100g": 5.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_telibo",
+  "nom": "Télibo",
+  "categorie": "plats",
+  "kcal_100g": 135,
+  "proteines_100g": 1.5,
+  "glucides_100g": 31.0,
+  "lipides_100g": 0.5,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_tapioca",
+  "nom": "Tapioca",
+  "categorie": "plats",
+  "kcal_100g": 150,
+  "proteines_100g": 0.5,
+  "glucides_100g": 37.0,
+  "lipides_100g": 0.1,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_couscous_legumes",
+  "nom": "Couscous aux légumes",
+  "categorie": "plats",
+  "kcal_100g": 130,
+  "proteines_100g": 4.0,
+  "glucides_100g": 22.0,
+  "lipides_100g": 3.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_riz_sauce_tomate",
+  "nom": "Riz sauce tomate",
+  "categorie": "plats",
+  "kcal_100g": 170,
+  "proteines_100g": 4.0,
+  "glucides_100g": 30.0,
+  "lipides_100g": 4.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_riz_haricot_legumes",
+  "nom": "Riz haricots légumes",
+  "categorie": "plats",
+  "kcal_100g": 150,
+  "proteines_100g": 5.0,
+  "glucides_100g": 26.0,
+  "lipides_100g": 3.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_feuilles_poisson",
+  "nom": "Sauce feuilles au poisson",
+  "categorie": "plats",
+  "kcal_100g": 90,
+  "proteines_100g": 7.0,
+  "glucides_100g": 5.0,
+  "lipides_100g": 5.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_tomate_legere",
+  "nom": "Sauce tomate allégée",
+  "categorie": "plats",
+  "kcal_100g": 70,
+  "proteines_100g": 2.0,
+  "glucides_100g": 7.0,
+  "lipides_100g": 4.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_graine_legere",
+  "nom": "Sauce graine allégée",
+  "categorie": "plats",
+  "kcal_100g": 140,
+  "proteines_100g": 4.0,
+  "glucides_100g": 6.0,
+  "lipides_100g": 11.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_arachide_poulet",
+  "nom": "Sauce arachide poulet",
+  "categorie": "plats",
+  "kcal_100g": 230,
+  "proteines_100g": 11.0,
+  "glucides_100g": 8.0,
+  "lipides_100g": 17.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_arachide_legume",
+  "nom": "Sauce arachide aux légumes",
+  "categorie": "plats",
+  "kcal_100g": 200,
+  "proteines_100g": 7.0,
+  "glucides_100g": 9.0,
+  "lipides_100g": 15.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_sauce_gombo_poisson_fume",
+  "nom": "Sauce gombo poisson fumé",
+  "categorie": "plats",
+  "kcal_100g": 85,
+  "proteines_100g": 5.0,
+  "glucides_100g": 7.0,
+  "lipides_100g": 4.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_haricot_huile_palme",
+  "nom": "Haricots à l'huile de palme",
+  "categorie": "plats",
+  "kcal_100g": 190,
+  "proteines_100g": 6.0,
+  "glucides_100g": 20.0,
+  "lipides_100g": 10.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_riz_blanc_haricot",
+  "nom": "Riz blanc et haricots",
+  "categorie": "plats",
+  "kcal_100g": 160,
+  "proteines_100g": 5.0,
+  "glucides_100g": 28.0,
+  "lipides_100g": 3.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_akassa_sans_sauce",
+  "nom": "Akassa nature",
+  "categorie": "plats",
+  "kcal_100g": 120,
+  "proteines_100g": 2.5,
+  "glucides_100g": 26.0,
+  "lipides_100g": 0.4,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_igname_pilee_arachide",
+  "nom": "Igname pilée sauce arachide",
+  "categorie": "plats",
+  "kcal_100g": 220,
+  "proteines_100g": 6.0,
+  "glucides_100g": 28.0,
+  "lipides_100g": 9.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_tapioca_lait",
+  "nom": "Tapioca au lait",
+  "categorie": "plats",
+  "kcal_100g": 120,
+  "proteines_100g": 2.0,
+  "glucides_100g": 22.0,
+  "lipides_100g": 3.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_brochette_poulet",
+  "nom": "Brochette de poulet",
+  "categorie": "plats",
+  "kcal_100g": 200,
+  "proteines_100g": 25.0,
+  "glucides_100g": 1.0,
+  "lipides_100g": 11.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ },
+ {
+  "id": "plat_crabe_sauce",
+  "nom": "Crabe en sauce",
+  "categorie": "plats",
+  "kcal_100g": 110,
+  "proteines_100g": 14.0,
+  "glucides_100g": 4.0,
+  "lipides_100g": 4.0,
+  "est_plat": true,
+  "est_personnalise": false,
+  "synonymes": [],
+  "source": "nutrisnap_tables",
+  "version": 1,
+  "mesures": [
+   {
+    "unite": "louche",
+    "libelle": "louche",
+    "quantite": 1,
+    "grammes": 100
+   },
+   {
+    "unite": "bol",
+    "libelle": "bol",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "part",
+    "libelle": "part",
+    "quantite": 1,
+    "grammes": 250
+   },
+   {
+    "unite": "assiette",
+    "libelle": "assiette",
+    "quantite": 1,
+    "grammes": 350
+   }
+  ]
+ }
+]

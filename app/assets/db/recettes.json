@@ -1,0 +1,3708 @@
+[
+ {
+  "id": "sauce_graine_poisson",
+  "nom": "Sauce graine au poisson",
+  "description": "La sauce de fête : graines de palme pilées, poisson fumé et piment.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce + 1 bol de pâte",
+  "temps_minutes": 45,
+  "tags": [
+   "sauce",
+   "poisson",
+   "traditionnel"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Faire chauffer l'huile rouge et y faire revenir l'oignon émincé.",
+   "Ajouter la tomate coupée, le piment et l'ail, laisser réduire 10 min.",
+   "Verser un demi-litre d'eau, ajouter le poisson fumé et le cube.",
+   "Laisser mijoter 20 min à feu doux, saler en fin de cuisson.",
+   "Servir avec de la pâte de maïs ou de l'igname pilée."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 3,
+    "unite": "cuillere_soupe",
+    "grammes": 39,
+    "kcal": 351.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 39.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "poisson_fume",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 100,
+    "kcal": 300.0,
+    "proteines": 55.0,
+    "glucides": 0.0,
+    "lipides": 8.0
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   },
+   {
+    "aliment_id": "ail",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 4.5,
+    "proteines": 0.2,
+    "glucides": 1.0,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "sel",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 0.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 0.0
+   }
+  ],
+  "kcal_total": 743.0,
+  "kcal_par_part": 186.0,
+  "proteines_par_part": 14.7,
+  "glucides_par_part": 4.9,
+  "lipides_par_part": 12.0
+ },
+ {
+  "id": "sauce_graine_legere",
+  "nom": "Sauce graine allégée",
+  "description": "Moitié moins d'huile, plus de feuilles : même goût, bien moins de calories.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce",
+  "temps_minutes": 35,
+  "tags": [
+   "sauce",
+   "poisson",
+   "allégé"
+  ],
+  "version_recette": "sauce_graine_poisson",
+  "etapes": [
+   "Chauffer une cuillère d'huile rouge seulement, faire revenir l'oignon.",
+   "Ajouter les tomates et laisser réduire pour épaissir la sauce.",
+   "Ajouter les feuilles de lalo lavées et le poisson fumé.",
+   "Mijoter 15 min ; le volume des feuilles remplace l'huile."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 240,
+    "kcal": 43.2,
+    "proteines": 2.2,
+    "glucides": 9.4,
+    "lipides": 0.5
+   },
+   {
+    "aliment_id": "feuilles_lalo",
+    "quantite": 2,
+    "unite": "poignee",
+    "grammes": 50,
+    "kcal": 17.0,
+    "proteines": 2.2,
+    "glucides": 2.0,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "poisson_fume",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 50,
+    "kcal": 150.0,
+    "proteines": 27.5,
+    "glucides": 0.0,
+    "lipides": 4.0
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 383.0,
+  "kcal_par_part": 96.0,
+  "proteines_par_part": 8.5,
+  "glucides_par_part": 5.7,
+  "lipides_par_part": 4.6
+ },
+ {
+  "id": "sauce_arachide_poulet",
+  "nom": "Sauce arachide au poulet",
+  "description": "Sauce onctueuse à la pâte d'arachide, poulet mijoté.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce + 1 bol de riz",
+  "temps_minutes": 50,
+  "tags": [
+   "sauce",
+   "poulet",
+   "traditionnel"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Faire revenir le poulet dans l'huile jusqu'à coloration.",
+   "Ajouter tomate et oignon, laisser fondre 10 min.",
+   "Délayer la pâte d'arachide dans un bol d'eau chaude et verser.",
+   "Mijoter 25 min en remuant, ajouter le piment et le cube."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "pate_arachide",
+    "quantite": 4,
+    "unite": "cuillere_soupe",
+    "grammes": 64,
+    "kcal": 376.3,
+    "proteines": 16.0,
+    "glucides": 10.2,
+    "lipides": 32.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "poulet_cuisse",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 150,
+    "kcal": 270.0,
+    "proteines": 28.5,
+    "glucides": 0.0,
+    "lipides": 16.5
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 851.0,
+  "kcal_par_part": 213.0,
+  "proteines_par_part": 12.1,
+  "glucides_par_part": 7.2,
+  "lipides_par_part": 15.6
+ },
+ {
+  "id": "sauce_arachide_poulet_legere",
+  "nom": "Sauce arachide au poulet (version légère)",
+  "description": "Moitié de pâte d'arachide, blanc de poulet et feuilles pour le volume.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce",
+  "temps_minutes": 40,
+  "tags": [
+   "sauce",
+   "poulet",
+   "allégé"
+  ],
+  "version_recette": "sauce_arachide_poulet",
+  "etapes": [
+   "Faire revenir le blanc de poulet sans matière grasse ajoutée.",
+   "Ajouter tomate et oignon, puis un verre d'eau.",
+   "Délayer la pâte d'arachide et verser dans la sauce.",
+   "Ajouter les feuilles en fin de cuisson pour épaissir."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "pate_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 32,
+    "kcal": 188.2,
+    "proteines": 8.0,
+    "glucides": 5.1,
+    "lipides": 16.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "poulet_blanc",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 150,
+    "kcal": 247.5,
+    "proteines": 46.5,
+    "glucides": 0.0,
+    "lipides": 5.4
+   },
+   {
+    "aliment_id": "feuilles_lalo",
+    "quantite": 2,
+    "unite": "poignee",
+    "grammes": 50,
+    "kcal": 17.0,
+    "proteines": 2.2,
+    "glucides": 2.0,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   }
+  ],
+  "kcal_total": 533.0,
+  "kcal_par_part": 133.0,
+  "proteines_par_part": 15.0,
+  "glucides_par_part": 6.2,
+  "lipides_par_part": 5.6
+ },
+ {
+  "id": "sauce_tomate_poisson",
+  "nom": "Sauce tomate au poisson",
+  "description": "La sauce du quotidien, avec du tilapia frais.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce + 1 bol de riz",
+  "temps_minutes": 35,
+  "tags": [
+   "sauce",
+   "poisson",
+   "quotidien"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Mixer tomates, oignon, ail et piment.",
+   "Faire chauffer l'huile et verser la purée, laisser réduire 15 min.",
+   "Ajouter le poisson et le cube, cuire 10 min à couvert."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 5,
+    "unite": "morceau",
+    "grammes": 300,
+    "kcal": 54.0,
+    "proteines": 2.7,
+    "glucides": 11.7,
+    "lipides": 0.6
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "tilapia_frais",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 150,
+    "kcal": 144.0,
+    "proteines": 30.0,
+    "glucides": 0.0,
+    "lipides": 2.5
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   },
+   {
+    "aliment_id": "ail",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 4.5,
+    "proteines": 0.2,
+    "glucides": 1.0,
+    "lipides": 0.0
+   }
+  ],
+  "kcal_total": 492.0,
+  "kcal_par_part": 123.0,
+  "proteines_par_part": 8.7,
+  "glucides_par_part": 6.0,
+  "lipides_par_part": 7.4
+ },
+ {
+  "id": "sauce_gombo_poisson_fume",
+  "nom": "Sauce gombo au poisson fumé",
+  "description": "Gombo frais coupé fin, poisson fumé, cuisson courte.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce + 1 bol de pâte",
+  "temps_minutes": 30,
+  "tags": [
+   "sauce",
+   "poisson",
+   "légume"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Émincer le gombo très fin.",
+   "Faire revenir oignon et tomate dans l'huile rouge.",
+   "Ajouter le poisson fumé, un verre d'eau et le gombo.",
+   "Cuire 10 min seulement pour garder le gombo tendre."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "gombo",
+    "quantite": 2,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 66.0,
+    "proteines": 3.8,
+    "glucides": 14.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   },
+   {
+    "aliment_id": "poisson_fume",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 50,
+    "kcal": 150.0,
+    "proteines": 27.5,
+    "glucides": 0.0,
+    "lipides": 4.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 10.8,
+    "proteines": 0.5,
+    "glucides": 2.3,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 399.0,
+  "kcal_par_part": 100.0,
+  "proteines_par_part": 8.5,
+  "glucides_par_part": 6.9,
+  "lipides_par_part": 4.5
+ },
+ {
+  "id": "sauce_feuilles_lalo",
+  "nom": "Sauce de feuilles de lalo",
+  "description": "Feuilles visqueuses, poisson fumé et un peu d'huile rouge.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce",
+  "temps_minutes": 40,
+  "tags": [
+   "sauce",
+   "feuilles",
+   "traditionnel"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Laver les feuilles, les émincer finement.",
+   "Faire revenir oignon et piment dans l'huile rouge.",
+   "Ajouter les feuilles, le gombo et le poisson, mijoter 20 min."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "feuilles_lalo",
+    "quantite": 3,
+    "unite": "poignee",
+    "grammes": 75,
+    "kcal": 25.5,
+    "proteines": 3.4,
+    "glucides": 3.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "poisson_fume",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 50,
+    "kcal": 150.0,
+    "proteines": 27.5,
+    "glucides": 0.0,
+    "lipides": 4.0
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "gombo",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 100,
+    "kcal": 33.0,
+    "proteines": 1.9,
+    "glucides": 7.0,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 498.0,
+  "kcal_par_part": 124.0,
+  "proteines_par_part": 8.7,
+  "glucides_par_part": 5.3,
+  "lipides_par_part": 7.8
+ },
+ {
+  "id": "sauce_claire_poisson",
+  "nom": "Sauce claire de poisson",
+  "description": "Bouillon léger, parfait avec une pâte lourde.",
+  "parts": 4,
+  "portion_texte": "1 louche de bouillon + 1 portion de poisson",
+  "temps_minutes": 25,
+  "tags": [
+   "sauce",
+   "poisson",
+   "léger"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Porter un litre d'eau à ébullition avec oignon, tomate et gingembre.",
+   "Ajouter le poisson et le piment, cuire 12 min.",
+   "Rectifier avec le cube, servir bien chaud."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "tilapia_frais",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 150,
+    "kcal": 144.0,
+    "proteines": 30.0,
+    "glucides": 0.0,
+    "lipides": 2.5
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   },
+   {
+    "aliment_id": "gingembre",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 2.4,
+    "proteines": 0.1,
+    "glucides": 0.5,
+    "lipides": 0.0
+   }
+  ],
+  "kcal_total": 234.0,
+  "kcal_par_part": 59.0,
+  "proteines_par_part": 8.4,
+  "glucides_par_part": 4.7,
+  "lipides_par_part": 0.9
+ },
+ {
+  "id": "sauce_nere",
+  "nom": "Sauce néré",
+  "description": "Sauce au soumbala, très parfumée, avec viande et poisson fumé.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce",
+  "temps_minutes": 55,
+  "tags": [
+   "sauce",
+   "viande",
+   "traditionnel"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Cuire la viande 25 min dans l'eau salée.",
+   "Faire revenir oignon et tomate dans l'huile rouge.",
+   "Délayer le soumbala, verser dans la sauce avec le bouillon de viande.",
+   "Ajouter viande et poisson fumé, mijoter 15 min."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "soumbala",
+    "quantite": 3,
+    "unite": "cuillere_soupe",
+    "grammes": 30,
+    "kcal": 75.0,
+    "proteines": 7.5,
+    "glucides": 6.0,
+    "lipides": 3.0
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "poisson_fume",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 50,
+    "kcal": 150.0,
+    "proteines": 27.5,
+    "glucides": 0.0,
+    "lipides": 4.0
+   },
+   {
+    "aliment_id": "boeuf",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 100,
+    "kcal": 190.0,
+    "proteines": 21.0,
+    "glucides": 0.0,
+    "lipides": 11.0
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 737.0,
+  "kcal_par_part": 184.0,
+  "proteines_par_part": 14.9,
+  "glucides_par_part": 6.1,
+  "lipides_par_part": 11.2
+ },
+ {
+  "id": "haricot_huile_palme",
+  "nom": "Haricots à l'huile de palme",
+  "description": "Haricots fondants, sauce rouge, oignon cru en fin de cuisson.",
+  "parts": 4,
+  "portion_texte": "1 bol de haricots",
+  "temps_minutes": 50,
+  "tags": [
+   "légumineuse",
+   "quotidien"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Faire chauffer l'huile, ajouter le concentré de tomate et l'oignon.",
+   "Verser les haricots cuits et un peu d'eau.",
+   "Mijoter 15 min, ajouter le piment et l'oignon cru en fin de cuisson."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "haricot_cuit",
+    "quantite": 4,
+    "unite": "louche",
+    "grammes": 400,
+    "kcal": 520.0,
+    "proteines": 34.0,
+    "glucides": 92.0,
+    "lipides": 2.0
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "tomate_concentree",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 16,
+    "kcal": 13.1,
+    "proteines": 0.6,
+    "glucides": 3.0,
+    "lipides": 0.1
+   }
+  ],
+  "kcal_total": 815.0,
+  "kcal_par_part": 204.0,
+  "proteines_par_part": 9.1,
+  "glucides_par_part": 26.5,
+  "lipides_par_part": 7.1
+ },
+ {
+  "id": "pate_rouge_mais",
+  "nom": "Pâte rouge",
+  "description": "La pâte de maïs classique, avec un peu d'huile rouge.",
+  "parts": 6,
+  "portion_texte": "1 boule de pâte (≈ 250 g)",
+  "temps_minutes": 30,
+  "tags": [
+   "féculent",
+   "quotidien"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Délayer la farine dans un litre d'eau froide.",
+   "Verser dans l'eau bouillante salée et remuer sans arrêt.",
+   "Ajouter l'huile rouge, cuire 10 min jusqu'à ce que la pâte se détache."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "farine_mais",
+    "quantite": 2,
+    "unite": "bol",
+    "grammes": 400,
+    "kcal": 1444.0,
+    "proteines": 30.0,
+    "glucides": 304.0,
+    "lipides": 14.4
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   },
+   {
+    "aliment_id": "sel",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 0.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 0.0
+   }
+  ],
+  "kcal_total": 1561.0,
+  "kcal_par_part": 260.0,
+  "proteines_par_part": 5.0,
+  "glucides_par_part": 50.7,
+  "lipides_par_part": 4.6
+ },
+ {
+  "id": "pate_blanche_igname",
+  "nom": "Pâte blanche d'igname",
+  "description": "Igname bouillie et pilée, sans matière grasse.",
+  "parts": 4,
+  "portion_texte": "1 boule (≈ 200 g)",
+  "temps_minutes": 40,
+  "tags": [
+   "féculent",
+   "quotidien"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Éplucher l'igname et couper en morceaux.",
+   "Cuire 25 min à l'eau bouillante salée.",
+   "Piler jusqu'à obtenir une pâte lisse."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "igname_fraiche",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 450,
+    "kcal": 531.0,
+    "proteines": 6.8,
+    "glucides": 126.0,
+    "lipides": 0.5
+   }
+  ],
+  "kcal_total": 531.0,
+  "kcal_par_part": 133.0,
+  "proteines_par_part": 1.7,
+  "glucides_par_part": 31.5,
+  "lipides_par_part": 0.1
+ },
+ {
+  "id": "igname_pilee_sauce_tomate",
+  "nom": "Igname pilée sauce tomate",
+  "description": "Le plat complet du dimanche midi.",
+  "parts": 4,
+  "portion_texte": "1 boule d'igname + 1 louche de sauce",
+  "temps_minutes": 55,
+  "tags": [
+   "plat complet",
+   "traditionnel"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Cuire et piler l'igname.",
+   "Préparer la sauce : huile, tomate mixée, oignon, piment.",
+   "Ajouter le poisson fumé et le cube, mijoter 15 min.",
+   "Servir la sauce sur l'igname pilée bien chaude."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "igname_fraiche",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 600,
+    "kcal": 708.0,
+    "proteines": 9.0,
+    "glucides": 168.0,
+    "lipides": 0.6
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 240,
+    "kcal": 43.2,
+    "proteines": 2.2,
+    "glucides": 9.4,
+    "lipides": 0.5
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "poisson_fume",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 50,
+    "kcal": 150.0,
+    "proteines": 27.5,
+    "glucides": 0.0,
+    "lipides": 4.0
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 1191.0,
+  "kcal_par_part": 298.0,
+  "proteines_par_part": 10.2,
+  "glucides_par_part": 47.2,
+  "lipides_par_part": 7.9
+ },
+ {
+  "id": "akassa_sauce_tomate",
+  "nom": "Akassa sauce tomate",
+  "description": "Pâte de maïs fermentée, sauce tomate au poisson fumé.",
+  "parts": 4,
+  "portion_texte": "1 boule d'akassa + 1 louche de sauce",
+  "temps_minutes": 40,
+  "tags": [
+   "féculent",
+   "poisson",
+   "quotidien"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Mélanger la farine de maïs à l'eau et laisser fermenter une nuit.",
+   "Cuire la pâte fermentée 20 min en remuant.",
+   "Préparer la sauce tomate avec l'huile rouge et le poisson fumé."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "farine_mais",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 722.0,
+    "proteines": 15.0,
+    "glucides": 152.0,
+    "lipides": 7.2
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "poisson_fume",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 50,
+    "kcal": 150.0,
+    "proteines": 27.5,
+    "glucides": 0.0,
+    "lipides": 4.0
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 1194.0,
+  "kcal_par_part": 298.0,
+  "proteines_par_part": 11.6,
+  "glucides_par_part": 42.6,
+  "lipides_par_part": 9.5
+ },
+ {
+  "id": "atassi_riz_haricot",
+  "nom": "Atassi (riz-haricot)",
+  "description": "Riz et haricots cuits ensemble, oignon et huile rouge.",
+  "parts": 4,
+  "portion_texte": "1 assiette (≈ 350 g)",
+  "temps_minutes": 60,
+  "tags": [
+   "plat complet",
+   "quotidien",
+   "économique"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Faire tremper les haricots la veille si possible.",
+   "Cuire les haricots 30 min, puis ajouter le riz lavé.",
+   "Ajouter l'huile rouge et l'oignon, cuire jusqu'à absorption de l'eau."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "riz_blanc_cru",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 720.0,
+    "proteines": 14.0,
+    "glucides": 158.0,
+    "lipides": 1.2
+   },
+   {
+    "aliment_id": "haricot_rouge_sec",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 660.0,
+    "proteines": 44.0,
+    "glucides": 120.0,
+    "lipides": 3.0
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "sel",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 0.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 0.0
+   }
+  ],
+  "kcal_total": 1521.0,
+  "kcal_par_part": 380.0,
+  "proteines_par_part": 14.7,
+  "glucides_par_part": 70.8,
+  "lipides_par_part": 4.3
+ },
+ {
+  "id": "gari_haricot",
+  "nom": "Gari et haricots",
+  "description": "Gari versé sur des haricots chauds, oignon et piment.",
+  "parts": 4,
+  "portion_texte": "1 assiette (≈ 300 g)",
+  "temps_minutes": 25,
+  "tags": [
+   "plat complet",
+   "économique",
+   "rapide"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Réchauffer les haricots avec l'huile rouge et l'oignon.",
+   "Verser le gari dans un bol, ajouter un peu d'eau pour l'humecter.",
+   "Servir les haricots sur le gari avec le piment."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "gari",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 700.0,
+    "proteines": 2.6,
+    "glucides": 172.0,
+    "lipides": 1.0
+   },
+   {
+    "aliment_id": "haricot_cuit",
+    "quantite": 3,
+    "unite": "louche",
+    "grammes": 300,
+    "kcal": 390.0,
+    "proteines": 25.5,
+    "glucides": 69.0,
+    "lipides": 1.5
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   }
+  ],
+  "kcal_total": 1255.0,
+  "kcal_par_part": 314.0,
+  "proteines_par_part": 7.5,
+  "glucides_par_part": 63.0,
+  "lipides_par_part": 4.0
+ },
+ {
+  "id": "attieke_poisson_braise",
+  "nom": "Attiéké poisson braisé",
+  "description": "Attiéké, tilapia braisé, tomate-oignon et citron.",
+  "parts": 3,
+  "portion_texte": "1 assiette (≈ 400 g)",
+  "temps_minutes": 45,
+  "tags": [
+   "plat complet",
+   "poisson",
+   "populaire"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Assaisonner le poisson avec ail, citron et piment, puis braiser 20 min.",
+   "Humidifier l'attiéké à la vapeur 5 min.",
+   "Préparer la salade tomate-oignon avec un filet d'huile.",
+   "Dresser ensemble, arroser de citron."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "attieke",
+    "quantite": 4,
+    "unite": "louche",
+    "grammes": 400,
+    "kcal": 640.0,
+    "proteines": 6.4,
+    "glucides": 140.0,
+    "lipides": 2.0
+   },
+   {
+    "aliment_id": "tilapia_frais",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 200,
+    "kcal": 192.0,
+    "proteines": 40.0,
+    "glucides": 0.0,
+    "lipides": 3.4
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "citron",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 34.8,
+    "proteines": 1.3,
+    "glucides": 10.8,
+    "lipides": 0.4
+   }
+  ],
+  "kcal_total": 1181.0,
+  "kcal_par_part": 394.0,
+  "proteines_par_part": 17.0,
+  "glucides_par_part": 56.2,
+  "lipides_par_part": 10.8
+ },
+ {
+  "id": "eba_gari",
+  "nom": "Eba",
+  "description": "Pâte de gari, la plus rapide à préparer.",
+  "parts": 4,
+  "portion_texte": "1 boule (≈ 200 g)",
+  "temps_minutes": 10,
+  "tags": [
+   "féculent",
+   "rapide",
+   "économique"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Porter un litre et demi d'eau à ébullition.",
+   "Verser le gari en pluie et remuer vigoureusement.",
+   "Former des boules, servir avec une sauce."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "gari",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 700.0,
+    "proteines": 2.6,
+    "glucides": 172.0,
+    "lipides": 1.0
+   }
+  ],
+  "kcal_total": 700.0,
+  "kcal_par_part": 175.0,
+  "proteines_par_part": 0.7,
+  "glucides_par_part": 43.0,
+  "lipides_par_part": 0.2
+ },
+ {
+  "id": "tapioca_lait",
+  "nom": "Tapioca au lait",
+  "description": "Dessert ou petit-déjeuner doux à l'amidon de manioc.",
+  "parts": 4,
+  "portion_texte": "1 bol",
+  "temps_minutes": 20,
+  "tags": [
+   "dessert",
+   "petit-déjeuner"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Délayer l'amidon dans le lait froid.",
+   "Chauffer en remuant jusqu'à épaississement.",
+   "Sucrer, parfumer au citron, servir tiède."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "amidon_manioc",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 700.0,
+    "proteines": 1.0,
+    "glucides": 174.0,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "lait_vache",
+    "quantite": 1,
+    "unite": "verre",
+    "grammes": 250,
+    "kcal": 155.0,
+    "proteines": 8.0,
+    "glucides": 12.0,
+    "lipides": 8.5
+   },
+   {
+    "aliment_id": "sucre_blanc",
+    "quantite": 3,
+    "unite": "sachet",
+    "grammes": 30,
+    "kcal": 120.0,
+    "proteines": 0.0,
+    "glucides": 30.0,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "citron",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 34.8,
+    "proteines": 1.3,
+    "glucides": 10.8,
+    "lipides": 0.4
+   }
+  ],
+  "kcal_total": 1010.0,
+  "kcal_par_part": 252.0,
+  "proteines_par_part": 2.6,
+  "glucides_par_part": 56.7,
+  "lipides_par_part": 2.3
+ },
+ {
+  "id": "ablo",
+  "nom": "Ablo",
+  "description": "Petit pain de maïs cuit à la vapeur, légèrement sucré.",
+  "parts": 6,
+  "portion_texte": "2 ablo",
+  "temps_minutes": 40,
+  "tags": [
+   "féculent",
+   "snack"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Mélanger farine, sucre, lait et un peu d'eau pour une pâte épaisse.",
+   "Verser dans des petits moules.",
+   "Cuire à la vapeur 25 min."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "farine_mais",
+    "quantite": 2,
+    "unite": "bol",
+    "grammes": 400,
+    "kcal": 1444.0,
+    "proteines": 30.0,
+    "glucides": 304.0,
+    "lipides": 14.4
+   },
+   {
+    "aliment_id": "sucre_blanc",
+    "quantite": 2,
+    "unite": "sachet",
+    "grammes": 20,
+    "kcal": 80.0,
+    "proteines": 0.0,
+    "glucides": 20.0,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "lait_vache",
+    "quantite": 1,
+    "unite": "verre",
+    "grammes": 250,
+    "kcal": 155.0,
+    "proteines": 8.0,
+    "glucides": 12.0,
+    "lipides": 8.5
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   }
+  ],
+  "kcal_total": 1796.0,
+  "kcal_par_part": 299.0,
+  "proteines_par_part": 6.3,
+  "glucides_par_part": 56.0,
+  "lipides_par_part": 6.0
+ },
+ {
+  "id": "alocco",
+  "nom": "Aloco",
+  "description": "Plantain mûr frit, le snack du soir.",
+  "parts": 4,
+  "portion_texte": "1 assiette (≈ 200 g)",
+  "temps_minutes": 20,
+  "tags": [
+   "snack",
+   "friture"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Éplucher et couper le plantain en rondelles.",
+   "Chauffer l'huile et frire 3 min de chaque côté.",
+   "Égoutter sur du papier absorbant."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "plantain_mur",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 600,
+    "kcal": 732.0,
+    "proteines": 7.8,
+    "glucides": 192.0,
+    "lipides": 2.4
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 4,
+    "unite": "cuillere_soupe",
+    "grammes": 52,
+    "kcal": 468.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 52.0
+   }
+  ],
+  "kcal_total": 1200.0,
+  "kcal_par_part": 300.0,
+  "proteines_par_part": 2.0,
+  "glucides_par_part": 48.0,
+  "lipides_par_part": 13.6
+ },
+ {
+  "id": "alocco_legere",
+  "nom": "Aloco allégée (au four)",
+  "description": "Même plantain, cuisson au four : quatre fois moins d'huile.",
+  "parts": 4,
+  "portion_texte": "1 assiette (≈ 200 g)",
+  "temps_minutes": 30,
+  "tags": [
+   "snack",
+   "allégé"
+  ],
+  "version_recette": "alocco",
+  "etapes": [
+   "Préchauffer le four à 200 °C.",
+   "Badigeonner les rondelles d'une cuillère d'huile.",
+   "Cuire 20 min en retournant à mi-cuisson."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "plantain_mur",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 600,
+    "kcal": 732.0,
+    "proteines": 7.8,
+    "glucides": 192.0,
+    "lipides": 2.4
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   }
+  ],
+  "kcal_total": 849.0,
+  "kcal_par_part": 212.0,
+  "proteines_par_part": 2.0,
+  "glucides_par_part": 48.0,
+  "lipides_par_part": 3.9
+ },
+ {
+  "id": "igname_frite",
+  "nom": "Igname frite",
+  "description": "Igname en bâtonnets, croustillante.",
+  "parts": 3,
+  "portion_texte": "1 assiette (≈ 250 g)",
+  "temps_minutes": 25,
+  "tags": [
+   "friture",
+   "snack"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Éplucher et couper l'igname en bâtonnets.",
+   "Faire frire 8 min dans l'huile chaude.",
+   "Saler et égoutter."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "igname_fraiche",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 600,
+    "kcal": 708.0,
+    "proteines": 9.0,
+    "glucides": 168.0,
+    "lipides": 0.6
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 4,
+    "unite": "cuillere_soupe",
+    "grammes": 52,
+    "kcal": 468.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 52.0
+   }
+  ],
+  "kcal_total": 1176.0,
+  "kcal_par_part": 392.0,
+  "proteines_par_part": 3.0,
+  "glucides_par_part": 56.0,
+  "lipides_par_part": 17.5
+ },
+ {
+  "id": "akara_niebe",
+  "nom": "Akara (beignets de niébé)",
+  "description": "Beignets de haricot cornille, croustillants dehors, moelleux dedans.",
+  "parts": 6,
+  "portion_texte": "3 beignets",
+  "temps_minutes": 60,
+  "tags": [
+   "snack",
+   "légumineuse",
+   "petit-déjeuner"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Faire tremper le niébé 2 h, retirer les peaux en frottant.",
+   "Mixer avec oignon, piment et sel pour une pâte épaisse.",
+   "Frire des cuillerées dans l'huile chaude."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "niebe_sec",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 672.0,
+    "proteines": 46.0,
+    "glucides": 120.0,
+    "lipides": 2.6
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 3,
+    "unite": "cuillere_soupe",
+    "grammes": 39,
+    "kcal": 351.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 39.0
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "sel",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 0.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 0.0
+   }
+  ],
+  "kcal_total": 1071.0,
+  "kcal_par_part": 178.0,
+  "proteines_par_part": 8.0,
+  "glucides_par_part": 21.8,
+  "lipides_par_part": 7.0
+ },
+ {
+  "id": "wagashi_frit",
+  "nom": "Wagashi frit",
+  "description": "Fromage peulh grillé à l'huile, servi avec du piment.",
+  "parts": 2,
+  "portion_texte": "2 morceaux",
+  "temps_minutes": 15,
+  "tags": [
+   "protéine",
+   "snack"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Couper le wagashi en tranches épaisses.",
+   "Dorer 2 min de chaque côté dans l'huile.",
+   "Saupoudrer de piment et servir chaud."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "wagashi",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 150,
+    "kcal": 375.0,
+    "proteines": 25.5,
+    "glucides": 4.5,
+    "lipides": 28.5
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 3,
+    "unite": "cuillere_soupe",
+    "grammes": 39,
+    "kcal": 351.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 39.0
+   },
+   {
+    "aliment_id": "piment_poudre",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 9.5,
+    "proteines": 0.4,
+    "glucides": 0.9,
+    "lipides": 0.5
+   }
+  ],
+  "kcal_total": 736.0,
+  "kcal_par_part": 368.0,
+  "proteines_par_part": 12.9,
+  "glucides_par_part": 2.7,
+  "lipides_par_part": 34.0
+ },
+ {
+  "id": "poulet_braise",
+  "nom": "Poulet braisé",
+  "description": "Poulet mariné au gingembre et à l'ail, braisé au charbon.",
+  "parts": 4,
+  "portion_texte": "1 cuisse",
+  "temps_minutes": 50,
+  "tags": [
+   "grillade",
+   "poulet"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Mariner le poulet 30 min avec ail, gingembre, piment et cube.",
+   "Braiser 25 min en retournant, en badigeonnant d'huile.",
+   "Servir avec des oignons crus et du piment."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "poulet_cuisse",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 200,
+    "kcal": 360.0,
+    "proteines": 38.0,
+    "glucides": 0.0,
+    "lipides": 22.0
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "ail",
+    "quantite": 2,
+    "unite": "cuillere_cafe",
+    "grammes": 6,
+    "kcal": 8.9,
+    "proteines": 0.4,
+    "glucides": 2.0,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "gingembre",
+    "quantite": 2,
+    "unite": "cuillere_cafe",
+    "grammes": 6,
+    "kcal": 4.8,
+    "proteines": 0.1,
+    "glucides": 1.1,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "piment_poudre",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 9.5,
+    "proteines": 0.4,
+    "glucides": 0.9,
+    "lipides": 0.5
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   }
+  ],
+  "kcal_total": 649.0,
+  "kcal_par_part": 162.0,
+  "proteines_par_part": 10.0,
+  "glucides_par_part": 2.5,
+  "lipides_par_part": 12.2
+ },
+ {
+  "id": "poisson_braise",
+  "nom": "Poisson braisé",
+  "description": "Tilapia entier braisé, mariné au gingembre.",
+  "parts": 4,
+  "portion_texte": "1/2 poisson",
+  "temps_minutes": 35,
+  "tags": [
+   "grillade",
+   "poisson"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Entailler le poisson et le frotter d'ail, gingembre et piment.",
+   "Badigeonner d'huile et braiser 12 min de chaque côté."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "tilapia_frais",
+    "quantite": 6,
+    "unite": "morceau",
+    "grammes": 300,
+    "kcal": 288.0,
+    "proteines": 60.0,
+    "glucides": 0.0,
+    "lipides": 5.1
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "ail",
+    "quantite": 2,
+    "unite": "cuillere_cafe",
+    "grammes": 6,
+    "kcal": 8.9,
+    "proteines": 0.4,
+    "glucides": 2.0,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "gingembre",
+    "quantite": 2,
+    "unite": "cuillere_cafe",
+    "grammes": 6,
+    "kcal": 4.8,
+    "proteines": 0.1,
+    "glucides": 1.1,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   }
+  ],
+  "kcal_total": 560.0,
+  "kcal_par_part": 140.0,
+  "proteines_par_part": 15.4,
+  "glucides_par_part": 2.1,
+  "lipides_par_part": 7.9
+ },
+ {
+  "id": "bouillie_mil",
+  "nom": "Bouillie de mil",
+  "description": "Bouillie épaisse, lait et citron.",
+  "parts": 4,
+  "portion_texte": "1 bol (≈ 300 ml)",
+  "temps_minutes": 25,
+  "tags": [
+   "petit-déjeuner",
+   "boisson"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Délayer la farine de mil dans de l'eau froide.",
+   "Verser dans l'eau bouillante et remuer 15 min.",
+   "Sucrer, ajouter le lait et un filet de citron."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "farine_mil",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 680.0,
+    "proteines": 20.0,
+    "glucides": 140.0,
+    "lipides": 8.0
+   },
+   {
+    "aliment_id": "sucre_blanc",
+    "quantite": 4,
+    "unite": "sachet",
+    "grammes": 40,
+    "kcal": 160.0,
+    "proteines": 0.0,
+    "glucides": 40.0,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "lait_vache",
+    "quantite": 1,
+    "unite": "verre",
+    "grammes": 250,
+    "kcal": 155.0,
+    "proteines": 8.0,
+    "glucides": 12.0,
+    "lipides": 8.5
+   },
+   {
+    "aliment_id": "citron",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 34.8,
+    "proteines": 1.3,
+    "glucides": 10.8,
+    "lipides": 0.4
+   }
+  ],
+  "kcal_total": 1030.0,
+  "kcal_par_part": 257.0,
+  "proteines_par_part": 7.3,
+  "glucides_par_part": 50.7,
+  "lipides_par_part": 4.2
+ },
+ {
+  "id": "bouillie_mais_sucree",
+  "nom": "Bouillie de maïs sucrée",
+  "description": "Bouillie de maïs au gingembre, petit-déjeuner économique.",
+  "parts": 4,
+  "portion_texte": "1 bol (≈ 300 ml)",
+  "temps_minutes": 20,
+  "tags": [
+   "petit-déjeuner",
+   "économique"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Délayer la farine dans l'eau froide.",
+   "Cuire 15 min en remuant avec le gingembre râpé.",
+   "Sucrer et ajouter le lait hors du feu."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "farine_mais",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 722.0,
+    "proteines": 15.0,
+    "glucides": 152.0,
+    "lipides": 7.2
+   },
+   {
+    "aliment_id": "sucre_blanc",
+    "quantite": 3,
+    "unite": "sachet",
+    "grammes": 30,
+    "kcal": 120.0,
+    "proteines": 0.0,
+    "glucides": 30.0,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "lait_vache",
+    "quantite": 1,
+    "unite": "verre",
+    "grammes": 250,
+    "kcal": 155.0,
+    "proteines": 8.0,
+    "glucides": 12.0,
+    "lipides": 8.5
+   },
+   {
+    "aliment_id": "gingembre",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 2.4,
+    "proteines": 0.1,
+    "glucides": 0.5,
+    "lipides": 0.0
+   }
+  ],
+  "kcal_total": 999.0,
+  "kcal_par_part": 250.0,
+  "proteines_par_part": 5.8,
+  "glucides_par_part": 48.6,
+  "lipides_par_part": 3.9
+ },
+ {
+  "id": "omelette_pain",
+  "nom": "Pain omelette",
+  "description": "Le petit-déjeuner de la rue, version maison.",
+  "parts": 2,
+  "portion_texte": "1 sandwich",
+  "temps_minutes": 15,
+  "tags": [
+   "petit-déjeuner",
+   "rapide"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Battre les œufs avec oignon et tomate émincés.",
+   "Cuire l'omelette dans l'huile chaude.",
+   "Garnir le pain et servir immédiatement."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "oeuf",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 150,
+    "kcal": 214.5,
+    "proteines": 19.5,
+    "glucides": 1.5,
+    "lipides": 15.0
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 0.5,
+    "unite": "morceau",
+    "grammes": 30.0,
+    "kcal": 12.0,
+    "proteines": 0.3,
+    "glucides": 2.7,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "pain_baguette",
+    "quantite": 2,
+    "unite": "part",
+    "grammes": 120,
+    "kcal": 324.0,
+    "proteines": 10.8,
+    "glucides": 66.0,
+    "lipides": 1.8
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 10.8,
+    "proteines": 0.5,
+    "glucides": 2.3,
+    "lipides": 0.1
+   }
+  ],
+  "kcal_total": 678.0,
+  "kcal_par_part": 339.0,
+  "proteines_par_part": 15.6,
+  "glucides_par_part": 36.3,
+  "lipides_par_part": 15.0
+ },
+ {
+  "id": "riz_au_gras",
+  "nom": "Riz au gras",
+  "description": "Riz mijoté dans un bouillon de tomate et de viande.",
+  "parts": 4,
+  "portion_texte": "1 assiette (≈ 350 g)",
+  "temps_minutes": 50,
+  "tags": [
+   "plat complet",
+   "quotidien"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Faire revenir la viande, puis ajouter tomate et oignon mixés.",
+   "Ajouter le riz lavé et deux volumes d'eau.",
+   "Couvrir et cuire 20 min à feu doux."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "riz_blanc_cru",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 720.0,
+    "proteines": 14.0,
+    "glucides": 158.0,
+    "lipides": 1.2
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "boeuf",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 100,
+    "kcal": 190.0,
+    "proteines": 21.0,
+    "glucides": 0.0,
+    "lipides": 11.0
+   }
+  ],
+  "kcal_total": 1232.0,
+  "kcal_par_part": 308.0,
+  "proteines_par_part": 9.7,
+  "glucides_par_part": 44.1,
+  "lipides_par_part": 9.8
+ },
+ {
+  "id": "riz_au_gras_legere",
+  "nom": "Riz au gras allégé",
+  "description": "Moins d'huile, plus de légumes, blanc de poulet.",
+  "parts": 4,
+  "portion_texte": "1 assiette (≈ 350 g)",
+  "temps_minutes": 45,
+  "tags": [
+   "plat complet",
+   "allégé"
+  ],
+  "version_recette": "riz_au_gras",
+  "etapes": [
+   "Faire revenir le poulet sans huile, puis ajouter tomate et oignon.",
+   "Ajouter le riz, les carottes en dés et l'eau.",
+   "Cuire 20 min à couvert."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "riz_blanc_cru",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 720.0,
+    "proteines": 14.0,
+    "glucides": 158.0,
+    "lipides": 1.2
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   },
+   {
+    "aliment_id": "poulet_blanc",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 100,
+    "kcal": 165.0,
+    "proteines": 31.0,
+    "glucides": 0.0,
+    "lipides": 3.6
+   },
+   {
+    "aliment_id": "carotte",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 49.2,
+    "proteines": 1.1,
+    "glucides": 12.0,
+    "lipides": 0.2
+   }
+  ],
+  "kcal_total": 1115.0,
+  "kcal_par_part": 279.0,
+  "proteines_par_part": 12.2,
+  "glucides_par_part": 45.8,
+  "lipides_par_part": 4.7
+ },
+ {
+  "id": "spaghetti_sauce_tomate",
+  "nom": "Spaghetti sauce tomate",
+  "description": "Pâtes à la sauce tomate viande, version maison.",
+  "parts": 4,
+  "portion_texte": "1 assiette (≈ 300 g)",
+  "temps_minutes": 35,
+  "tags": [
+   "plat complet",
+   "rapide"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Cuire les spaghetti al dente.",
+   "Préparer la sauce : viande, tomate, oignon, cube.",
+   "Mélanger et laisser 5 min à feu doux."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "spaghetti_cuit",
+    "quantite": 2,
+    "unite": "bol",
+    "grammes": 500,
+    "kcal": 790.0,
+    "proteines": 29.0,
+    "glucides": 155.0,
+    "lipides": 4.5
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   },
+   {
+    "aliment_id": "boeuf",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 100,
+    "kcal": 190.0,
+    "proteines": 21.0,
+    "glucides": 0.0,
+    "lipides": 11.0
+   }
+  ],
+  "kcal_total": 1278.0,
+  "kcal_par_part": 319.0,
+  "proteines_par_part": 13.1,
+  "glucides_par_part": 42.0,
+  "lipides_par_part": 10.6
+ },
+ {
+  "id": "ragout_igname_viande",
+  "nom": "Ragoût d'igname à la viande",
+  "description": "Igname fondante dans une sauce tomate à la viande.",
+  "parts": 4,
+  "portion_texte": "1 bol (≈ 350 g)",
+  "temps_minutes": 60,
+  "tags": [
+   "plat complet",
+   "traditionnel"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Cuire la viande 30 min.",
+   "Ajouter l'igname en morceaux, la tomate, l'oignon et l'huile.",
+   "Mijoter 25 min jusqu'à ce que l'igname soit tendre."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "igname_fraiche",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 600,
+    "kcal": 708.0,
+    "proteines": 9.0,
+    "glucides": 168.0,
+    "lipides": 0.6
+   },
+   {
+    "aliment_id": "boeuf",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 150,
+    "kcal": 285.0,
+    "proteines": 31.5,
+    "glucides": 0.0,
+    "lipides": 16.5
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 1198.0,
+  "kcal_par_part": 299.0,
+  "proteines_par_part": 11.1,
+  "glucides_par_part": 46.6,
+  "lipides_par_part": 7.8
+ },
+ {
+  "id": "soupe_poisson",
+  "nom": "Soupe de poisson",
+  "description": "Bouillon relevé, parfait le soir.",
+  "parts": 4,
+  "portion_texte": "1 bol (≈ 350 ml)",
+  "temps_minutes": 30,
+  "tags": [
+   "soupe",
+   "poisson",
+   "léger"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Faire revenir oignon et tomate dans l'huile.",
+   "Ajouter un litre d'eau, le gingembre et le piment.",
+   "Ajouter le poisson et cuire 12 min."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "tilapia_frais",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 200,
+    "kcal": 192.0,
+    "proteines": 40.0,
+    "glucides": 0.0,
+    "lipides": 3.4
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "gingembre",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 2.4,
+    "proteines": 0.1,
+    "glucides": 0.5,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   }
+  ],
+  "kcal_total": 399.0,
+  "kcal_par_part": 100.0,
+  "proteines_par_part": 10.9,
+  "glucides_par_part": 4.7,
+  "lipides_par_part": 4.3
+ },
+ {
+  "id": "riz_haricot_legumes",
+  "nom": "Riz haricots légumes",
+  "description": "Un seul plat équilibré : céréale, légumineuse, légumes.",
+  "parts": 4,
+  "portion_texte": "1 assiette (≈ 350 g)",
+  "temps_minutes": 45,
+  "tags": [
+   "plat complet",
+   "équilibré",
+   "économique"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Cuire le riz.",
+   "Faire revenir oignon, carotte et chou dans l'huile.",
+   "Ajouter les haricots et le riz, mélanger 5 min."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "riz_blanc_cru",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 720.0,
+    "proteines": 14.0,
+    "glucides": 158.0,
+    "lipides": 1.2
+   },
+   {
+    "aliment_id": "haricot_cuit",
+    "quantite": 2,
+    "unite": "louche",
+    "grammes": 200,
+    "kcal": 260.0,
+    "proteines": 17.0,
+    "glucides": 46.0,
+    "lipides": 1.0
+   },
+   {
+    "aliment_id": "carotte",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 49.2,
+    "proteines": 1.1,
+    "glucides": 12.0,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "chou",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 100,
+    "kcal": 25.0,
+    "proteines": 1.3,
+    "glucides": 6.0,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 13,
+    "kcal": 117.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 13.0
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   }
+  ],
+  "kcal_total": 1195.0,
+  "kcal_par_part": 299.0,
+  "proteines_par_part": 8.5,
+  "glucides_par_part": 56.9,
+  "lipides_par_part": 3.9
+ },
+ {
+  "id": "salade_tomate_oignon",
+  "nom": "Salade tomate-oignon",
+  "description": "L'accompagnement frais de tous les plats de rue.",
+  "parts": 2,
+  "portion_texte": "1 bol",
+  "temps_minutes": 10,
+  "tags": [
+   "accompagnement",
+   "léger",
+   "rapide"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Couper tomates et oignon en fines rondelles.",
+   "Assaisonner avec huile, citron, sel et piment."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "tomate",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 240,
+    "kcal": 43.2,
+    "proteines": 2.2,
+    "glucides": 9.4,
+    "lipides": 0.5
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 4.5,
+    "kcal": 40.5,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 4.5
+   },
+   {
+    "aliment_id": "citron",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 34.8,
+    "proteines": 1.3,
+    "glucides": 10.8,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "sel",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 0.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 0.5,
+    "unite": "morceau",
+    "grammes": 30.0,
+    "kcal": 12.0,
+    "proteines": 0.6,
+    "glucides": 2.7,
+    "lipides": 0.1
+   }
+  ],
+  "kcal_total": 154.0,
+  "kcal_par_part": 77.0,
+  "proteines_par_part": 2.4,
+  "glucides_par_part": 14.1,
+  "lipides_par_part": 2.8
+ },
+ {
+  "id": "sauce_tomate_poisson_fume",
+  "nom": "Sauce tomate au poisson fumé",
+  "description": "Sauce du quotidien, relevée par le poisson fumé.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce",
+  "temps_minutes": 30,
+  "tags": [
+   "sauce",
+   "poisson",
+   "quotidien"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Mixer tomate, oignon et piment.",
+   "Faire chauffer l'huile et verser la purée, réduire 10 min.",
+   "Ajouter le poisson fumé et le cube, mijoter 10 min."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 240,
+    "kcal": 43.2,
+    "proteines": 2.2,
+    "glucides": 9.4,
+    "lipides": 0.5
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "poisson_fume",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 100,
+    "kcal": 300.0,
+    "proteines": 55.0,
+    "glucides": 0.0,
+    "lipides": 8.0
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 633.0,
+  "kcal_par_part": 158.0,
+  "proteines_par_part": 14.8,
+  "glucides_par_part": 5.2,
+  "lipides_par_part": 8.8
+ },
+ {
+  "id": "foutou_banane",
+  "nom": "Foutou banane",
+  "description": "Plantain vert et manioc pilés ensemble, sans matière grasse.",
+  "parts": 4,
+  "portion_texte": "1 boule (≈ 250 g)",
+  "temps_minutes": 45,
+  "tags": [
+   "féculent",
+   "traditionnel"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Éplucher le plantain vert et le manioc, couper en morceaux.",
+   "Cuire 30 min à l'eau bouillante salée.",
+   "Piler ensemble jusqu'à obtenir une pâte lisse."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "plantain_vert",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 600,
+    "kcal": 912.0,
+    "proteines": 7.8,
+    "glucides": 216.0,
+    "lipides": 1.2
+   },
+   {
+    "aliment_id": "manioc_frais",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 450,
+    "kcal": 720.0,
+    "proteines": 6.3,
+    "glucides": 171.0,
+    "lipides": 1.3
+   }
+  ],
+  "kcal_total": 1632.0,
+  "kcal_par_part": 408.0,
+  "proteines_par_part": 3.5,
+  "glucides_par_part": 96.8,
+  "lipides_par_part": 0.6
+ },
+ {
+  "id": "sauce_arachide_legumes",
+  "nom": "Sauce arachide aux légumes",
+  "description": "Sauce arachide sans viande, épaissie par les feuilles et les carottes.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce",
+  "temps_minutes": 35,
+  "tags": [
+   "sauce",
+   "légume",
+   "économique"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Faire revenir oignon et carottes coupées en dés.",
+   "Délayer la pâte d'arachide dans un bol d'eau chaude et verser.",
+   "Ajouter les feuilles et mijoter 20 min."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "pate_arachide",
+    "quantite": 3,
+    "unite": "cuillere_soupe",
+    "grammes": 48,
+    "kcal": 282.2,
+    "proteines": 12.0,
+    "glucides": 7.7,
+    "lipides": 24.0
+   },
+   {
+    "aliment_id": "feuilles_lalo",
+    "quantite": 2,
+    "unite": "poignee",
+    "grammes": 50,
+    "kcal": 17.0,
+    "proteines": 2.2,
+    "glucides": 2.0,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "carotte",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 49.2,
+    "proteines": 1.1,
+    "glucides": 12.0,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 404.0,
+  "kcal_par_part": 101.0,
+  "proteines_par_part": 4.4,
+  "glucides_par_part": 8.3,
+  "lipides_par_part": 6.3
+ },
+ {
+  "id": "poulet_braise_legumes",
+  "nom": "Poulet braisé aux légumes",
+  "description": "Poulet mariné, servi avec des légumes braisés dans le même plat.",
+  "parts": 4,
+  "portion_texte": "1 cuisse + légumes",
+  "temps_minutes": 50,
+  "tags": [
+   "grillade",
+   "poulet",
+   "équilibré"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Mariner le poulet avec ail, cube et un peu d'huile.",
+   "Braiser le poulet 20 min.",
+   "Ajouter carottes et haricots verts, cuire 10 min de plus."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "poulet_cuisse",
+    "quantite": 4,
+    "unite": "morceau",
+    "grammes": 200,
+    "kcal": 360.0,
+    "proteines": 38.0,
+    "glucides": 0.0,
+    "lipides": 22.0
+   },
+   {
+    "aliment_id": "carotte",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 49.2,
+    "proteines": 1.1,
+    "glucides": 12.0,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "haricot_vert",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 100,
+    "kcal": 37.0,
+    "proteines": 1.8,
+    "glucides": 7.0,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "ail",
+    "quantite": 2,
+    "unite": "cuillere_cafe",
+    "grammes": 6,
+    "kcal": 8.9,
+    "proteines": 0.4,
+    "glucides": 2.0,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 697.0,
+  "kcal_par_part": 174.0,
+  "proteines_par_part": 10.4,
+  "glucides_par_part": 5.4,
+  "lipides_par_part": 12.2
+ },
+ {
+  "id": "riz_jollof",
+  "nom": "Riz jollof",
+  "description": "Riz mijoté dans une sauce tomate épicée.",
+  "parts": 4,
+  "portion_texte": "1 assiette (≈ 350 g)",
+  "temps_minutes": 45,
+  "tags": [
+   "plat complet",
+   "populaire"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Mixer tomates, oignon et piment.",
+   "Faire revenir le concentré dans l'huile, ajouter la purée et réduire 10 min.",
+   "Ajouter le riz lavé et deux volumes d'eau, cuire 20 min à couvert."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "riz_blanc_cru",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 720.0,
+    "proteines": 14.0,
+    "glucides": 158.0,
+    "lipides": 1.2
+   },
+   {
+    "aliment_id": "tomate_concentree",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 32,
+    "kcal": 26.2,
+    "proteines": 1.3,
+    "glucides": 6.1,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 21.6,
+    "proteines": 1.1,
+    "glucides": 4.7,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   },
+   {
+    "aliment_id": "piment_poudre",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 9.5,
+    "proteines": 0.4,
+    "glucides": 0.9,
+    "lipides": 0.5
+   }
+  ],
+  "kcal_total": 1043.0,
+  "kcal_par_part": 261.0,
+  "proteines_par_part": 4.4,
+  "glucides_par_part": 43.9,
+  "lipides_par_part": 7.1
+ },
+ {
+  "id": "soupe_poisson_fume",
+  "nom": "Soupe de poisson fumé",
+  "description": "Bouillon parfumé, prêt en moins de 30 minutes.",
+  "parts": 4,
+  "portion_texte": "1 bol (≈ 350 ml)",
+  "temps_minutes": 25,
+  "tags": [
+   "soupe",
+   "poisson",
+   "rapide"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Porter un litre d'eau à ébullition avec tomate, oignon et gingembre.",
+   "Ajouter le poisson fumé et le piment, cuire 12 min.",
+   "Rectifier avec le cube et servir chaud."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "poisson_fume",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 100,
+    "kcal": 300.0,
+    "proteines": 55.0,
+    "glucides": 0.0,
+    "lipides": 8.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 21.6,
+    "proteines": 1.1,
+    "glucides": 4.7,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "gingembre",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 2.4,
+    "proteines": 0.1,
+    "glucides": 0.5,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 380.0,
+  "kcal_par_part": 95.0,
+  "proteines_par_part": 14.6,
+  "glucides_par_part": 4.2,
+  "lipides_par_part": 2.2
+ },
+ {
+  "id": "niebe_huile_palme",
+  "nom": "Niébé à l'huile de palme",
+  "description": "Haricots cornille mijotés à l'huile rouge, un classique économique.",
+  "parts": 4,
+  "portion_texte": "1 bol de niébé",
+  "temps_minutes": 75,
+  "tags": [
+   "légumineuse",
+   "économique",
+   "traditionnel"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Faire tremper le niébé 2 h, puis cuire 45 min.",
+   "Faire revenir oignon et concentré dans l'huile rouge.",
+   "Ajouter les haricots et un peu d'eau, mijoter 15 min."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "niebe_sec",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 672.0,
+    "proteines": 46.0,
+    "glucides": 120.0,
+    "lipides": 2.6
+   },
+   {
+    "aliment_id": "huile_palme_rouge",
+    "quantite": 2,
+    "unite": "cuillere_soupe",
+    "grammes": 26,
+    "kcal": 234.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 26.0
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "piment_frais",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 1.1,
+    "glucides": 5.4,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "tomate_concentree",
+    "quantite": 1,
+    "unite": "cuillere_soupe",
+    "grammes": 16,
+    "kcal": 13.1,
+    "proteines": 0.6,
+    "glucides": 3.0,
+    "lipides": 0.1
+   }
+  ],
+  "kcal_total": 967.0,
+  "kcal_par_part": 242.0,
+  "proteines_par_part": 12.1,
+  "glucides_par_part": 33.5,
+  "lipides_par_part": 7.2
+ },
+ {
+  "id": "salade_avocat_tomate",
+  "nom": "Salade avocat-tomate",
+  "description": "Fraîche, rapide, bonne source de bonnes graisses.",
+  "parts": 2,
+  "portion_texte": "1 bol",
+  "temps_minutes": 10,
+  "tags": [
+   "accompagnement",
+   "rapide",
+   "léger"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Couper avocat et tomates en dés.",
+   "Ajouter l'oignon émincé, le jus de citron et l'huile."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "avocat",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 240,
+    "kcal": 384.0,
+    "proteines": 4.8,
+    "glucides": 21.6,
+    "lipides": 36.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 3,
+    "unite": "morceau",
+    "grammes": 180,
+    "kcal": 32.4,
+    "proteines": 1.6,
+    "glucides": 7.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 0.5,
+    "unite": "morceau",
+    "grammes": 30.0,
+    "kcal": 12.0,
+    "proteines": 0.3,
+    "glucides": 2.7,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "citron",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 34.8,
+    "proteines": 1.3,
+    "glucides": 10.8,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 4.5,
+    "kcal": 40.5,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 4.5
+   }
+  ],
+  "kcal_total": 504.0,
+  "kcal_par_part": 252.0,
+  "proteines_par_part": 4.0,
+  "glucides_par_part": 21.1,
+  "lipides_par_part": 20.6
+ },
+ {
+  "id": "klui_klui",
+  "nom": "Klui-Klui (beignets d'arachide)",
+  "description": "Beignets croustillants à la farine d'arachide.",
+  "parts": 6,
+  "portion_texte": "3 beignets",
+  "temps_minutes": 30,
+  "tags": [
+   "snack",
+   "arachide"
+  ],
+  "version_recette": null,
+  "etapes": [
+   "Mélanger farine d'arachide, sucre et un peu d'eau pour une pâte ferme.",
+   "Former de petits beignets.",
+   "Frire dans l'huile chaude jusqu'à coloration."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "farine_arachide",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 200,
+    "kcal": 1160.0,
+    "proteines": 50.0,
+    "glucides": 60.0,
+    "lipides": 80.0
+   },
+   {
+    "aliment_id": "sucre_blanc",
+    "quantite": 3,
+    "unite": "sachet",
+    "grammes": 30,
+    "kcal": 120.0,
+    "proteines": 0.0,
+    "glucides": 30.0,
+    "lipides": 0.0
+   },
+   {
+    "aliment_id": "huile_arachide",
+    "quantite": 3,
+    "unite": "cuillere_soupe",
+    "grammes": 39,
+    "kcal": 351.0,
+    "proteines": 0.0,
+    "glucides": 0.0,
+    "lipides": 39.0
+   }
+  ],
+  "kcal_total": 1631.0,
+  "kcal_par_part": 272.0,
+  "proteines_par_part": 8.3,
+  "glucides_par_part": 15.0,
+  "lipides_par_part": 19.8
+ },
+ {
+  "id": "sauce_feuilles_legere",
+  "nom": "Sauce de feuilles légère",
+  "description": "Sans huile rouge, avec courge et carottes pour le fondant.",
+  "parts": 4,
+  "portion_texte": "1 louche de sauce",
+  "temps_minutes": 30,
+  "tags": [
+   "sauce",
+   "feuilles",
+   "allégé"
+  ],
+  "version_recette": "sauce_feuilles_lalo",
+  "etapes": [
+   "Cuire carottes et courge 10 min dans un peu d'eau.",
+   "Ajouter les feuilles, la tomate et l'oignon.",
+   "Ajouter le poisson fumé et mijoter 10 min sans ajouter d'huile."
+  ],
+  "ingredients": [
+   {
+    "aliment_id": "feuilles_lalo",
+    "quantite": 3,
+    "unite": "poignee",
+    "grammes": 75,
+    "kcal": 25.5,
+    "proteines": 3.4,
+    "glucides": 3.0,
+    "lipides": 0.4
+   },
+   {
+    "aliment_id": "carotte",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 49.2,
+    "proteines": 1.1,
+    "glucides": 12.0,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "courge_musquee",
+    "quantite": 1,
+    "unite": "bol",
+    "grammes": 100,
+    "kcal": 31.0,
+    "proteines": 1.0,
+    "glucides": 6.5,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "poisson_fume",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 50,
+    "kcal": 150.0,
+    "proteines": 27.5,
+    "glucides": 0.0,
+    "lipides": 4.0
+   },
+   {
+    "aliment_id": "tomate",
+    "quantite": 2,
+    "unite": "morceau",
+    "grammes": 120,
+    "kcal": 21.6,
+    "proteines": 1.1,
+    "glucides": 4.7,
+    "lipides": 0.2
+   },
+   {
+    "aliment_id": "oignon",
+    "quantite": 1,
+    "unite": "morceau",
+    "grammes": 60,
+    "kcal": 24.0,
+    "proteines": 0.7,
+    "glucides": 5.4,
+    "lipides": 0.1
+   },
+   {
+    "aliment_id": "cube_bouillon",
+    "quantite": 1,
+    "unite": "cuillere_cafe",
+    "grammes": 3,
+    "kcal": 7.5,
+    "proteines": 0.3,
+    "glucides": 0.6,
+    "lipides": 0.3
+   }
+  ],
+  "kcal_total": 309.0,
+  "kcal_par_part": 77.0,
+  "proteines_par_part": 8.7,
+  "glucides_par_part": 8.0,
+  "lipides_par_part": 1.3
+ }
+]

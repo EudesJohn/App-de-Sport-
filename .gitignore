@@ -1,0 +1,48 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# Android / iOS
+android/key.properties
+app/android/key.properties
+*.jks
+*.keystore
+ios/Pods/
+ios/.symlinks/
+
+# Données locales
+*.db
+*.sqlite
+*.sqlite-journal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Artefacts de build / livrables
+dist/
+*.apk
+*.aab
+*.ipa
+
+# Installeurs et archives lourdes
+*.msi
+*.zip
+*.tar.gz
+
+# Divers
+.DS_Store
+Thumbs.db
